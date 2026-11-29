@@ -2,28 +2,24 @@
   "date": "2026-11-29",
   "slides": [
     {
-      "title": "What's On Tonight",
-      "body": "71 events across Golf, F1, Soccer, College Basketball, NFL, International Basketball, NHL, NBA."
+      "title": "Sunday Sports Schedule",
+      "body": "A full day of action across golf, soccer, basketball, hockey, and football."
     },
     {
-      "title": "Game 1",
-      "body": "DP World Tour at BMW Australian PGA Championship 12:00 AM ET on Check listings"
+      "title": "Early Soccer Kickoff",
+      "body": "BMW Australian PGA Championship at 12:00 AM ET, then Eredivisie and Serie A."
     },
     {
-      "title": "Game 2",
-      "body": "Formula 1 at Qatar Airways Qatar Grand Prix 8:30 AM ET on Apple TV"
+      "title": "Premier League Focus",
+      "body": "Liverpool-Everton, Newcastle-Brighton, and more on USA, Universo, and Peacock."
     },
     {
-      "title": "Game 3",
-      "body": "FC Utrecht at ADO Den Haag 6:15 AM ET on Check listings"
+      "title": "La Liga + Europe",
+      "body": "Osasuna-Valencia, Barcelona-Depor, Napoli-Sassuolo, and Marseille-Auxerre."
     },
     {
-      "title": "Game 4",
-      "body": "Fiorentina at Udinese 6:30 AM ET on CBSSN / Paramount+"
-    },
-    {
-      "title": "Game 5",
-      "body": "Liverpool at Everton 7:00 AM ET on Check listings"
+      "title": "More Ways to Watch",
+      "body": "CBSN, Paramount+, ESPN+, beIN Sports, and Fandango round out the coverage."
     }
   ],
   "pngFiles": [
@@ -39,7 +35,8 @@
     "slide-10.png",
     "slide-11.png",
     "slide-12.png",
-    "slide-13.png"
+    "slide-13.png",
+    "slide-14.png"
   ],
-  "generatedAt": "2026-11-23T04:30:29.584Z"
+  "generatedAt": "2026-11-29T11:00:13.436Z"
 }

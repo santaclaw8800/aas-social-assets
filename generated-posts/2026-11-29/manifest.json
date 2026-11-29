@@ -1,10 +1,25 @@
 {
   "date": "2026-11-29",
-  "scheduleHash": "967be3dc5b34f4a3e38f6cda466a8514d2cb5bde063ee798e2a900823908fcd6",
-  "reason": "weekly",
-  "source": "deterministic",
-  "generatedAt": "2026-11-23T04:30:29.584Z",
-  "model": null,
+  "scheduleHash": "1c6db58ea55d8ffe4f4ea3568f88b46528c9f0c5941fb5960435a506aff56f6a",
+  "reason": "verification",
+  "source": "openai",
+  "generatedAt": "2026-11-29T11:00:13.436Z",
+  "model": "gpt-5.4-mini",
   "maxOutputTokens": 1200,
-  "openAiUsage": null
+  "openAiUsage": {
+    "input_tokens": 882,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 380,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1262
+  }
 }
