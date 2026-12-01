@@ -2,28 +2,24 @@
   "date": "2026-12-01",
   "slides": [
     {
-      "title": "What's On Tonight",
-      "body": "35 events across International Basketball, Soccer, College Basketball, NBA, NHL."
+      "title": "All-Day Slate",
+      "body": "37 games on tap with hoops, hockey and soccer from noon to late night."
     },
     {
-      "title": "Game 1",
-      "body": "Austin Spurs at Laketown Squadron 12:00 PM ET on NBA App"
+      "title": "Early Games",
+      "body": "Austin Spurs vs Laketown Squadron at 12:00 PM ET on NBA App."
     },
     {
-      "title": "Game 2",
-      "body": "Cleveland Charge at Wisconsin Herd 12:30 PM ET on NBA App / TV32"
+      "title": "Prime-Time Stack",
+      "body": "7:00 PM ET is loaded: Pacers-Cavs, Grizzlies-76ers, Flames-Red Wings and more."
     },
     {
-      "title": "Game 3",
-      "body": "Ipswich Town at Coventry City 3:00 PM ET on Check listings"
+      "title": "TV Spotlight",
+      "body": "Knicks vs Bulls hits NBC at 8:00 PM ET. Check local listings and streaming options."
     },
     {
-      "title": "Game 4",
-      "body": "Columbia Lions at St. John's Red Storm 6:30 PM ET on ESPN+"
-    },
-    {
-      "title": "Game 5",
-      "body": "Ball State Cardinals at Maryland Terrapins 6:30 PM ET on B1G+"
+      "title": "How to Watch",
+      "body": "NBA App, ESPN+, DAZN, NBC, USA Net, Universo, Hulu and more across the slate."
     }
   ],
   "pngFiles": [
@@ -33,7 +29,8 @@
     "slide-4.png",
     "slide-5.png",
     "slide-6.png",
-    "slide-7.png"
+    "slide-7.png",
+    "slide-8.png"
   ],
-  "generatedAt": "2026-11-30T04:36:15.197Z"
+  "generatedAt": "2026-12-01T11:03:11.316Z"
 }
