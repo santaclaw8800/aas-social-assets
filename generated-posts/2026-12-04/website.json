@@ -19,7 +19,7 @@
           "Golf Chnl",
           "Peacock"
         ],
-        "status": "upcoming",
+        "status": "live",
         "isNational": true,
         "tournament": "PGA Tour"
       },
@@ -58,7 +58,7 @@
         "channels": [
           "Golf Chnl"
         ],
-        "status": "upcoming",
+        "status": "live",
         "isNational": true,
         "tournament": "DP World Tour"
       },
@@ -76,62 +76,9 @@
         "channels": [
           "Golf Chnl"
         ],
-        "status": "upcoming",
+        "status": "live",
         "isNational": true,
         "tournament": "DP World Tour"
-      },
-      {
-        "id": "nbl-401875321",
-        "sport": "International Basketball",
-        "homeTeam": {
-          "name": "New Zealand Breakers",
-          "abbreviation": "NZL",
-          "record": "5-11"
-        },
-        "awayTeam": {
-          "name": "Melbourne United",
-          "abbreviation": "MEL",
-          "record": "9-6"
-        },
-        "startTime": "2026-12-04T06:30Z",
-        "timeET": "1:30 AM ET",
-        "channels": [],
-        "status": "upcoming"
-      },
-      {
-        "id": "nbl-401875323",
-        "sport": "International Basketball",
-        "homeTeam": {
-          "name": "Illawarra Hawks",
-          "abbreviation": "HWK",
-          "record": "6-11"
-        },
-        "awayTeam": {
-          "name": "Sydney Kings",
-          "abbreviation": "SYD",
-          "record": "9-5"
-        },
-        "startTime": "2026-12-04T08:30Z",
-        "timeET": "3:30 AM ET",
-        "channels": [],
-        "status": "upcoming"
-      },
-      {
-        "id": "f1-600057451",
-        "sport": "F1",
-        "homeTeam": {
-          "name": "Etihad Airways Abu Dhabi Grand Prix"
-        },
-        "awayTeam": {
-          "name": "Formula 1"
-        },
-        "startTime": "2026-12-04T09:30Z",
-        "timeET": "4:30 AM ET",
-        "channels": [
-          "Apple TV"
-        ],
-        "status": "upcoming",
-        "isNational": true
       },
       {
         "id": "eredivisie-401875522",
@@ -168,9 +115,12 @@
         },
         "startTime": "2026-12-04T19:30Z",
         "timeET": "2:30 PM ET",
-        "channels": [],
+        "channels": [
+          "Fandango"
+        ],
         "status": "upcoming",
         "venue": "Allianz Arena, München",
+        "isNational": true,
         "tournament": "Bundesliga"
       },
       {
@@ -211,9 +161,12 @@
         },
         "startTime": "2026-12-04T19:45Z",
         "timeET": "2:45 PM ET",
-        "channels": [],
+        "channels": [
+          "beIn Sports"
+        ],
         "status": "upcoming",
         "venue": "Stadium Municipal de Toulouse, Toulouse",
+        "isNational": true,
         "tournament": "Ligue 1"
       },
       {
@@ -227,11 +180,12 @@
         "awayTeam": {
           "name": "Espanyol",
           "abbreviation": "ESP",
-          "record": "4-3-6"
+          "record": "4-4-6"
         },
         "startTime": "2026-12-04T20:00Z",
         "timeET": "3:00 PM ET",
         "channels": [
+          "ESPN Deportes",
           "ESPN+"
         ],
         "status": "upcoming",
@@ -310,12 +264,12 @@
         "homeTeam": {
           "name": "Atlanta Hawks",
           "abbreviation": "ATL",
-          "record": "13-6"
+          "record": "13-8"
         },
         "awayTeam": {
           "name": "Philadelphia 76ers",
           "abbreviation": "PHI",
-          "record": "16-5"
+          "record": "18-5"
         },
         "startTime": "2026-12-05T00:00Z",
         "timeET": "7:00 PM ET",
@@ -337,7 +291,7 @@
         "awayTeam": {
           "name": "UConn Huskies",
           "abbreviation": "CONN",
-          "record": "4-2"
+          "record": "5-2"
         },
         "startTime": "2026-12-05T00:00Z",
         "timeET": "7:00 PM ET",
@@ -354,12 +308,12 @@
         "homeTeam": {
           "name": "Duke Blue Devils",
           "abbreviation": "DUKE",
-          "record": "5-2"
+          "record": "6-2"
         },
         "awayTeam": {
           "name": "Harvard Crimson",
           "abbreviation": "HARV",
-          "record": "3-6"
+          "record": "3-7"
         },
         "startTime": "2026-12-05T00:00Z",
         "timeET": "7:00 PM ET",
@@ -376,7 +330,7 @@
         "homeTeam": {
           "name": "West Virginia Mountaineers",
           "abbreviation": "WVU",
-          "record": "6-1"
+          "record": "8-1"
         },
         "awayTeam": {
           "name": "Harvard Crimson",
@@ -420,12 +374,12 @@
         "homeTeam": {
           "name": "New York Islanders",
           "abbreviation": "NYI",
-          "record": "13-8-5"
+          "record": "14-9-5"
         },
         "awayTeam": {
           "name": "San Jose Sharks",
           "abbreviation": "SJ",
-          "record": "12-15-2"
+          "record": "12-17-2"
         },
         "startTime": "2026-12-05T00:00Z",
         "timeET": "7:00 PM ET",
@@ -449,7 +403,7 @@
         "awayTeam": {
           "name": "College Park Skyhawks",
           "abbreviation": "CPS",
-          "record": "2-6"
+          "record": "2-8"
         },
         "startTime": "2026-12-05T00:00Z",
         "timeET": "7:00 PM ET",
@@ -468,12 +422,12 @@
         "homeTeam": {
           "name": "Noblesville Boom",
           "abbreviation": "NOB",
-          "record": "3-6"
+          "record": "4-6"
         },
         "awayTeam": {
           "name": "Cleveland Charge",
           "abbreviation": "CLC",
-          "record": "2-5"
+          "record": "2-7"
         },
         "startTime": "2026-12-05T00:00Z",
         "timeET": "7:00 PM ET",
@@ -494,7 +448,7 @@
         "awayTeam": {
           "name": "Delaware Blue Coats",
           "abbreviation": "DEL",
-          "record": "5-4"
+          "record": "6-4"
         },
         "startTime": "2026-12-05T00:00Z",
         "timeET": "7:00 PM ET",
@@ -520,7 +474,8 @@
         "startTime": "2026-12-05T01:00Z",
         "timeET": "8:00 PM ET",
         "channels": [
-          "ABC"
+          "ABC",
+          "ERADM"
         ],
         "status": "upcoming",
         "venue": "AT&T Stadium, Arlington, TX",
@@ -554,12 +509,12 @@
         "homeTeam": {
           "name": "St. Louis Blues",
           "abbreviation": "STL",
-          "record": "14-10-3"
+          "record": "14-11-3"
         },
         "awayTeam": {
           "name": "Chicago Blackhawks",
           "abbreviation": "CHI",
-          "record": "11-14-2"
+          "record": "12-15-2"
         },
         "startTime": "2026-12-05T01:00Z",
         "timeET": "8:00 PM ET",
@@ -621,12 +576,12 @@
         "homeTeam": {
           "name": "Memphis Hustle",
           "abbreviation": "MHU",
-          "record": "2-5"
+          "record": "2-6"
         },
         "awayTeam": {
           "name": "Laketown Squadron",
           "abbreviation": "LAK",
-          "record": "2-5"
+          "record": "2-7"
         },
         "startTime": "2026-12-05T01:00Z",
         "timeET": "8:00 PM ET",
@@ -664,12 +619,12 @@
         "homeTeam": {
           "name": "Vancouver Canucks",
           "abbreviation": "VAN",
-          "record": "6-21-2"
+          "record": "6-22-2"
         },
         "awayTeam": {
           "name": "Buffalo Sabres",
           "abbreviation": "BUF",
-          "record": "11-11-4"
+          "record": "12-11-5"
         },
         "startTime": "2026-12-05T02:00Z",
         "timeET": "9:00 PM ET",
@@ -687,12 +642,12 @@
         "homeTeam": {
           "name": "Dallas Mavericks",
           "abbreviation": "DAL",
-          "record": "12-7"
+          "record": "12-9"
         },
         "awayTeam": {
           "name": "San Antonio Spurs",
           "abbreviation": "SA",
-          "record": "17-4"
+          "record": "18-5"
         },
         "startTime": "2026-12-05T02:30Z",
         "timeET": "9:30 PM ET",
@@ -710,12 +665,12 @@
         "homeTeam": {
           "name": "Anaheim Ducks",
           "abbreviation": "ANA",
-          "record": "12-15-1"
+          "record": "12-15-2"
         },
         "awayTeam": {
           "name": "Seattle Kraken",
           "abbreviation": "SEA",
-          "record": "12-10-2"
+          "record": "13-11-2"
         },
         "startTime": "2026-12-05T03:00Z",
         "timeET": "10:00 PM ET",
@@ -729,60 +684,43 @@
         "isNational": true
       }
     ],
-    "lastUpdated": "2026-11-30T04:30:03.556Z"
+    "lastUpdated": "2026-12-04T11:00:02.650Z"
   },
   "social": {
-    "caption": "🏟️ What's On Tonight — Friday, December 4, 2026\n\n⛳ Golf  ·  🏀 International Basketball  ·  🏎️ F1  ·  ⚽ Soccer  ·  🏈 College Football  ·  🏀 NBA  ·  🏀 College Basketball  ·  🏒 NHL\n\n34 games on tonight — swipe to see the full schedule with channel info!\n\nKnow where to watch. Every game. Every channel.\n📲 Follow @any_and_all_sports for daily schedules!\n\n— — — — — — — — — —\n\n#AnyAndAllSports #WhatsOnTonight #SportsTonight\n#SportsSchedule #SportsTV #SportsTVSchedule #WatchSports\n#WhereToWatch #GameTonight #SportsOnTV #LiveSports\n\n#Golf #PGA #PGATour #LPGA #LIVGolf #ChampionsTour #DPWorldTour\n#FIBA #EuroLeague #InternationalBasketball #BasketballWorldCup\n#F1 #Formula1 #F1Racing #GrandPrix\n#Soccer #Football #PremierLeague #LaLiga #SerieA #Bundesliga #MLS #UCL #ChampionsLeague\n#CollegeFootball #NCAAF #CFB #CFBPlayoff\n#NBA #NBATonight #NBABasketball #NBAonESPN #NBAonTNT\n#MarchMadness #CollegeBasketball #NCAAB #NCAABasketball #CollegeHoops #FinalFour\n#NHL #NHLTonight #Hockey #StanleyCup #NHLonTNT #NHLonESPN\n\n#NBA #NFL #MLB #NHL #Soccer #Golf #UFC #Tennis #F1\n#CollegeBasketball #MarchMadness #WNBA #NASCAR\n#ESPN #FOXSports #TNT #NBC #Peacock #AppleTV #Netflix\n#SportsContent #SportsMedia #SportsNews #DailySports",
+    "caption": "Schedule check: golf all day, soccer and college hoops at 7 PM ET, plus 76ers-Hawks and Sharks-Islanders. Watch on NBC, Golf Channel, Peacock, ESPN, ESPN+, Fox, CBSSN, Amazon Prime, Paramount+, beIN Sports, and follow @any_and_all_sports for daily game times.",
     "hashtags": [
       "#AnyAndAllSports",
-      "#WhatsOnTonight",
-      "#SportsTonight",
       "#SportsSchedule",
-      "#SportsTV",
-      "#SportsTVSchedule",
-      "#WatchSports",
-      "#WhereToWatch",
-      "#GameTonight",
-      "#SportsOnTV",
-      "#LiveSports",
+      "#NBASchedule",
+      "#NHLSchedule",
+      "#CollegeHoops",
+      "#CollegeFootball",
       "#Golf",
+      "#Soccer",
+      "#LaLiga",
       "#PGA",
-      "#PGATour",
-      "#LPGA",
-      "#LIVGolf",
-      "#ChampionsTour",
-      "#DPWorldTour",
-      "#FIBA",
-      "#EuroLeague",
-      "#InternationalBasketball",
-      "#BasketballWorldCup",
-      "#F1",
-      "#Formula1"
+      "#WNBA",
+      "#MLS",
+      "#EPL",
+      "#WatchLive",
+      "#SportsToday"
     ],
     "slides": [
       {
-        "title": "What's On Tonight",
-        "body": "34 events across Golf, International Basketball, F1, Soccer, College Football, NBA, College Basketball, NHL."
+        "title": "All-Day Golf",
+        "body": "PGA Tour, Champions Tour, and DP World Tour start at 12:00 AM ET on NBC, Golf Channel, Peacock, ABC, ESPN2, and ESPN+."
       },
       {
-        "title": "Game 1",
-        "body": "PGA Tour at Hero World Challenge 12:00 AM ET on NBC / Golf Chnl"
+        "title": "Top Soccer Matches",
+        "body": "Watch Bayern Munich, PSG, Roma, Espanyol, West Ham, and Sporting CP across Fandango, Paramount+, beIN Sports, and ESPN+."
       },
       {
-        "title": "Game 2",
-        "body": "Champions Tour at Skechers World Champions Cup 12:00 AM ET on ABC / ESPN2"
+        "title": "7 PM ET Stack",
+        "body": "UConn-Illinois, Harvard-Duke, Louisiana Tech-Georgia Southern, 76ers-Hawks, and Sharks-Islanders all hit at 7 PM ET."
       },
       {
-        "title": "Game 3",
-        "body": "DP World Tour at Capital.com Australian Open 12:00 AM ET on Golf Chnl"
-      },
-      {
-        "title": "Game 4",
-        "body": "DP World Tour at Nedbank Golf Challenge 12:00 AM ET on Golf Chnl"
-      },
-      {
-        "title": "Game 5",
-        "body": "Melbourne United at New Zealand Breakers 1:30 AM ET on Check listings"
+        "title": "Where to Watch",
+        "body": "NBC, Golf Channel, Peacock, ESPN, ESPN+, ESPN2, Fox, CBSSN, Amazon Prime, Paramount+, beIN Sports, and NBC Sports."
       }
     ],
     "pngFiles": [
@@ -791,9 +729,8 @@
       "slide-3.png",
       "slide-4.png",
       "slide-5.png",
-      "slide-6.png",
-      "slide-7.png"
+      "slide-6.png"
     ]
   },
-  "lastUpdated": "2026-11-30T04:45:16.677Z"
+  "lastUpdated": "2026-12-04T11:03:09.916Z"
 }
