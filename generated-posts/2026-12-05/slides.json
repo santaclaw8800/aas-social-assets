@@ -2,28 +2,24 @@
   "date": "2026-12-05",
   "slides": [
     {
-      "title": "What's On Tonight",
-      "body": "97 events across Golf, F1, International Basketball, Soccer, MMA/UFC, College Basketball, College Football, NHL, NBA."
+      "title": "Saturday Sports Schedule",
+      "body": "Big day across golf, soccer, hoops, and more. Start early and stay tuned all day."
     },
     {
-      "title": "Game 1",
-      "body": "PGA Tour at Hero World Challenge 12:00 AM ET on NBC / Golf Chnl"
+      "title": "Golf on All Morning",
+      "body": "Hero World Challenge, World Champions Cup, Australian Open, and Nedbank Golf Challenge."
     },
     {
-      "title": "Game 2",
-      "body": "Champions Tour at Skechers World Champions Cup 12:00 AM ET on ABC / ESPN2"
+      "title": "Premier League Lead",
+      "body": "Liverpool at Chelsea at 7:30a ET on Peacock. Hull City at Bournemouth on USA/Universo."
     },
     {
-      "title": "Game 3",
-      "body": "DP World Tour at Capital.com Australian Open 12:00 AM ET on Golf Chnl"
+      "title": "More Soccer All Morning",
+      "body": "La Liga, EFL Championship, Serie A, and Bundesliga matches stream across ESPN+, Paramount+, and more."
     },
     {
-      "title": "Game 4",
-      "body": "DP World Tour at Nedbank Golf Challenge 12:00 AM ET on Golf Chnl"
-    },
-    {
-      "title": "Game 5",
-      "body": "Formula 1 at Etihad Airways Abu Dhabi Grand Prix 4:30 AM ET on Apple TV"
+      "title": "Watch + Follow",
+      "body": "Check your local listings. Follow @any_and_all_sports for the daily sports schedule."
     }
   ],
   "pngFiles": [
@@ -46,5 +42,5 @@
     "slide-17.png",
     "slide-18.png"
   ],
-  "generatedAt": "2026-11-30T04:48:17.228Z"
+  "generatedAt": "2026-12-05T11:03:09.613Z"
 }
