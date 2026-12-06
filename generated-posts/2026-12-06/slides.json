@@ -2,28 +2,24 @@
   "date": "2026-12-06",
   "slides": [
     {
-      "title": "What's On Tonight",
-      "body": "83 events across Golf, F1, International Basketball, Soccer, College Basketball, NFL, NHL, NBA."
+      "title": "Morning Golf",
+      "body": "Hero World Challenge, Skechers World Champions Cup, Australian Open and Nedbank Golf Challenge all tee off at 12:00 AM ET."
     },
     {
-      "title": "Game 1",
-      "body": "PGA Tour at Hero World Challenge 12:00 AM ET on NBC / Golf Chnl"
+      "title": "Early Soccer Start",
+      "body": "Eredivisie, Serie A and Championship action begins at 6:15 AM ET. Check ESPN+, Paramount+ and CBSSN."
     },
     {
-      "title": "Game 2",
-      "body": "Champions Tour at Skechers World Champions Cup 12:00 AM ET on ABC / ESPN2"
+      "title": "Premier League & More",
+      "body": "Fulham-Everton and Sunderland-Newcastle hit Peacock at 9:00 AM ET, with Lyon-Troyes on beIN Sports."
     },
     {
-      "title": "Game 3",
-      "body": "DP World Tour at Capital.com Australian Open 12:00 AM ET on Golf Chnl"
+      "title": "Top Matchups",
+      "body": "Real Madrid at Athletic Club (ESPN+) at 10:15 AM ET and Dortmund-Schalke on USA Net / Fandango at 9:30 AM ET."
     },
     {
-      "title": "Game 4",
-      "body": "DP World Tour at Nedbank Golf Challenge 12:00 AM ET on Golf Chnl"
-    },
-    {
-      "title": "Game 5",
-      "body": "Formula 1 at Etihad Airways Abu Dhabi Grand Prix 4:30 AM ET on Apple TV"
+      "title": "Watch & Follow",
+      "body": "Use the listed channels and streaming apps all day, and follow @any_and_all_sports for the next slate."
     }
   ],
   "pngFiles": [
@@ -44,5 +40,5 @@
     "slide-15.png",
     "slide-16.png"
   ],
-  "generatedAt": "2026-11-30T04:51:17.727Z"
+  "generatedAt": "2026-12-06T11:03:10.456Z"
 }

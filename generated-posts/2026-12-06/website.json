@@ -19,7 +19,7 @@
           "Golf Chnl",
           "Peacock"
         ],
-        "status": "upcoming",
+        "status": "live",
         "isNational": true,
         "tournament": "PGA Tour"
       },
@@ -58,7 +58,7 @@
         "channels": [
           "Golf Chnl"
         ],
-        "status": "upcoming",
+        "status": "live",
         "isNational": true,
         "tournament": "DP World Tour"
       },
@@ -76,44 +76,9 @@
         "channels": [
           "Golf Chnl"
         ],
-        "status": "upcoming",
+        "status": "live",
         "isNational": true,
         "tournament": "DP World Tour"
-      },
-      {
-        "id": "f1-600057451",
-        "sport": "F1",
-        "homeTeam": {
-          "name": "Etihad Airways Abu Dhabi Grand Prix"
-        },
-        "awayTeam": {
-          "name": "Formula 1"
-        },
-        "startTime": "2026-12-04T09:30Z",
-        "timeET": "4:30 AM ET",
-        "channels": [
-          "Apple TV"
-        ],
-        "status": "upcoming",
-        "isNational": true
-      },
-      {
-        "id": "nbl-401875325",
-        "sport": "International Basketball",
-        "homeTeam": {
-          "name": "Sydney Kings",
-          "abbreviation": "SYD",
-          "record": "9-5"
-        },
-        "awayTeam": {
-          "name": "Perth Wildcats",
-          "abbreviation": "PER",
-          "record": "7-7"
-        },
-        "startTime": "2026-12-06T06:00Z",
-        "timeET": "1:00 AM ET",
-        "channels": [],
-        "status": "upcoming"
       },
       {
         "id": "eredivisie-401875524",
@@ -151,7 +116,7 @@
         "startTime": "2026-12-06T11:30Z",
         "timeET": "6:30 AM ET",
         "channels": [
-          "Paramount+"
+          "CBSSN"
         ],
         "status": "upcoming",
         "venue": "Stadio Luigi Ferraris, Genova",
@@ -257,18 +222,21 @@
         "homeTeam": {
           "name": "Everton",
           "abbreviation": "EVE",
-          "record": "4-5-3"
+          "record": "4-5-4"
         },
         "awayTeam": {
           "name": "Fulham",
           "abbreviation": "FUL",
-          "record": "2-5-5"
+          "record": "2-6-5"
         },
         "startTime": "2026-12-06T14:00Z",
         "timeET": "9:00 AM ET",
-        "channels": [],
+        "channels": [
+          "Peacock"
+        ],
         "status": "upcoming",
         "venue": "Hill Dickinson Stadium, Liverpool",
+        "isNational": true,
         "tournament": "Premier League"
       },
       {
@@ -277,18 +245,21 @@
         "homeTeam": {
           "name": "Newcastle United",
           "abbreviation": "NEW",
-          "record": "4-4-4"
+          "record": "5-4-4"
         },
         "awayTeam": {
           "name": "Sunderland",
           "abbreviation": "SUN",
-          "record": "2-3-7"
+          "record": "2-3-8"
         },
         "startTime": "2026-12-06T14:00Z",
         "timeET": "9:00 AM ET",
-        "channels": [],
+        "channels": [
+          "Peacock"
+        ],
         "status": "upcoming",
         "venue": "St. James' Park, Newcastle-upon-Tyne",
+        "isNational": true,
         "tournament": "Premier League"
       },
       {
@@ -302,12 +273,12 @@
         "awayTeam": {
           "name": "Atalanta",
           "abbreviation": "ATA",
-          "record": "4-3-5"
+          "record": "5-3-5"
         },
         "startTime": "2026-12-06T14:00Z",
         "timeET": "9:00 AM ET",
         "channels": [
-          "Paramount+"
+          "CBSSN"
         ],
         "status": "upcoming",
         "venue": "Olimpico, Roma",
@@ -329,9 +300,12 @@
         },
         "startTime": "2026-12-06T14:00Z",
         "timeET": "9:00 AM ET",
-        "channels": [],
+        "channels": [
+          "beIn Sports"
+        ],
         "status": "upcoming",
         "venue": "Stade de l'Aube, Paris",
+        "isNational": true,
         "tournament": "Ligue 1"
       },
       {
@@ -349,9 +323,13 @@
         },
         "startTime": "2026-12-06T14:30Z",
         "timeET": "9:30 AM ET",
-        "channels": [],
+        "channels": [
+          "USA Net",
+          "Fandango"
+        ],
         "status": "upcoming",
         "venue": "Veltins Arena, Gelsenkirchen",
+        "isNational": true,
         "tournament": "Bundesliga"
       },
       {
@@ -365,7 +343,7 @@
         "awayTeam": {
           "name": "Real Madrid",
           "abbreviation": "RMA",
-          "record": "11-0-3"
+          "record": "12-0-3"
         },
         "startTime": "2026-12-06T15:15Z",
         "timeET": "10:15 AM ET",
@@ -409,7 +387,7 @@
         "awayTeam": {
           "name": "Casa Pia",
           "abbreviation": "CPAC",
-          "record": "2-2-7"
+          "record": "2-3-7"
         },
         "startTime": "2026-12-06T15:30Z",
         "timeET": "10:30 AM ET",
@@ -464,18 +442,22 @@
         "homeTeam": {
           "name": "Tottenham Hotspur",
           "abbreviation": "TOT",
-          "record": "5-3-4"
+          "record": "5-4-4"
         },
         "awayTeam": {
           "name": "Arsenal",
           "abbreviation": "ARS",
-          "record": "9-2-1"
+          "record": "9-3-1"
         },
         "startTime": "2026-12-06T16:30Z",
         "timeET": "11:30 AM ET",
-        "channels": [],
+        "channels": [
+          "NBC",
+          "Telemundo"
+        ],
         "status": "upcoming",
         "venue": "Tottenham Hotspur Stadium, London",
+        "isNational": true,
         "tournament": "Premier League"
       },
       {
@@ -493,9 +475,12 @@
         },
         "startTime": "2026-12-06T16:30Z",
         "timeET": "11:30 AM ET",
-        "channels": [],
+        "channels": [
+          "Fandango"
+        ],
         "status": "upcoming",
         "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg",
+        "isNational": true,
         "tournament": "Bundesliga"
       },
       {
@@ -504,12 +489,12 @@
         "homeTeam": {
           "name": "Florida Gators",
           "abbreviation": "FLA",
-          "record": "7-1"
+          "record": "7-2"
         },
         "awayTeam": {
           "name": "Vermont Catamounts",
           "abbreviation": "UVM",
-          "record": "3-7"
+          "record": "3-8"
         },
         "startTime": "2026-12-06T17:00Z",
         "timeET": "12:00 PM ET",
@@ -526,12 +511,12 @@
         "homeTeam": {
           "name": "Notre Dame Fighting Irish",
           "abbreviation": "ND",
-          "record": "7-0"
+          "record": "8-0"
         },
         "awayTeam": {
           "name": "Florida State Seminoles",
           "abbreviation": "FSU",
-          "record": "8-1"
+          "record": "9-1"
         },
         "startTime": "2026-12-06T17:00Z",
         "timeET": "12:00 PM ET",
@@ -541,6 +526,27 @@
         "status": "upcoming",
         "venue": "Purcell Pavilion, South Bend, IN",
         "isNational": true
+      },
+      {
+        "id": "mls-401937455",
+        "sport": "Soccer",
+        "homeTeam": {
+          "name": "Charlotte FC",
+          "abbreviation": "CLT"
+        },
+        "awayTeam": {
+          "name": "FC Cincinnati",
+          "abbreviation": "CIN"
+        },
+        "startTime": "2026-12-06T17:00Z",
+        "timeET": "12:00 PM ET",
+        "channels": [
+          "Apple TV"
+        ],
+        "status": "upcoming",
+        "venue": "Bank of America Stadium, Charlotte, North Carolina",
+        "isNational": true,
+        "tournament": "MLS"
       },
       {
         "id": "seriea-401875006",
@@ -571,7 +577,7 @@
         "homeTeam": {
           "name": "Getafe",
           "abbreviation": "GET",
-          "record": "3-3-7"
+          "record": "3-4-7"
         },
         "awayTeam": {
           "name": "Valencia",
@@ -727,7 +733,7 @@
         "homeTeam": {
           "name": "Tampa Bay Buccaneers",
           "abbreviation": "TB",
-          "record": "3-7"
+          "record": "3-8"
         },
         "awayTeam": {
           "name": "Los Angeles Chargers",
@@ -769,12 +775,12 @@
         "homeTeam": {
           "name": "Duke Blue Devils",
           "abbreviation": "DUKE",
-          "record": "6-1"
+          "record": "6-2"
         },
         "awayTeam": {
           "name": "Virginia Tech Hokies",
           "abbreviation": "VT",
-          "record": "8-0"
+          "record": "9-0"
         },
         "startTime": "2026-12-06T19:00Z",
         "timeET": "2:00 PM ET",
@@ -791,12 +797,12 @@
         "homeTeam": {
           "name": "Kentucky Wildcats",
           "abbreviation": "UK",
-          "record": "8-0"
+          "record": "9-0"
         },
         "awayTeam": {
           "name": "Bellarmine Knights",
           "abbreviation": "BELL",
-          "record": "3-5"
+          "record": "3-6"
         },
         "startTime": "2026-12-06T19:00Z",
         "timeET": "2:00 PM ET",
@@ -813,12 +819,12 @@
         "homeTeam": {
           "name": "Vanderbilt Commodores",
           "abbreviation": "VAN",
-          "record": "8-1"
+          "record": "8-2"
         },
         "awayTeam": {
           "name": "South Alabama Jaguars",
           "abbreviation": "USA",
-          "record": "3-6"
+          "record": "4-6"
         },
         "startTime": "2026-12-06T19:00Z",
         "timeET": "2:00 PM ET",
@@ -840,7 +846,7 @@
         "awayTeam": {
           "name": "Minnesota Golden Gophers",
           "abbreviation": "MINN",
-          "record": "8-0"
+          "record": "9-0"
         },
         "startTime": "2026-12-06T19:00Z",
         "timeET": "2:00 PM ET",
@@ -857,12 +863,12 @@
         "homeTeam": {
           "name": "North Carolina Tar Heels",
           "abbreviation": "UNC",
-          "record": "7-2"
+          "record": "7-3"
         },
         "awayTeam": {
           "name": "Elon Phoenix",
           "abbreviation": "ELON",
-          "record": "4-3"
+          "record": "5-3"
         },
         "startTime": "2026-12-06T19:00Z",
         "timeET": "2:00 PM ET",
@@ -879,12 +885,12 @@
         "homeTeam": {
           "name": "Memphis Hustle",
           "abbreviation": "MHU",
-          "record": "2-5"
+          "record": "3-6"
         },
         "awayTeam": {
           "name": "Laketown Squadron",
           "abbreviation": "LAK",
-          "record": "2-5"
+          "record": "2-8"
         },
         "startTime": "2026-12-06T19:00Z",
         "timeET": "2:00 PM ET",
@@ -905,7 +911,7 @@
         "awayTeam": {
           "name": "Maine Celtics",
           "abbreviation": "MNE",
-          "record": "6-2"
+          "record": "8-2"
         },
         "startTime": "2026-12-06T19:00Z",
         "timeET": "2:00 PM ET",
@@ -921,12 +927,12 @@
         "homeTeam": {
           "name": "Noblesville Boom",
           "abbreviation": "NOB",
-          "record": "3-6"
+          "record": "5-6"
         },
         "awayTeam": {
           "name": "Cleveland Charge",
           "abbreviation": "CLC",
-          "record": "2-5"
+          "record": "2-8"
         },
         "startTime": "2026-12-06T19:00Z",
         "timeET": "2:00 PM ET",
@@ -943,7 +949,7 @@
         "homeTeam": {
           "name": "AC Milan",
           "abbreviation": "MIL",
-          "record": "8-3-1"
+          "record": "9-3-1"
         },
         "awayTeam": {
           "name": "Parma",
@@ -975,9 +981,12 @@
         },
         "startTime": "2026-12-06T19:45Z",
         "timeET": "2:45 PM ET",
-        "channels": [],
+        "channels": [
+          "beIn Sports"
+        ],
         "status": "upcoming",
         "venue": "Stade Vélodrome, Marseille",
+        "isNational": true,
         "tournament": "Ligue 1"
       },
       {
@@ -986,12 +995,12 @@
         "homeTeam": {
           "name": "Northwestern State Lady Demons",
           "abbreviation": "NWST",
-          "record": "4-4"
+          "record": "4-5"
         },
         "awayTeam": {
           "name": "LSU Tigers",
           "abbreviation": "LSU",
-          "record": "9-0"
+          "record": "10-0"
         },
         "startTime": "2026-12-06T20:00Z",
         "timeET": "3:00 PM ET",
@@ -1008,12 +1017,12 @@
         "homeTeam": {
           "name": "Ole Miss Rebels",
           "abbreviation": "MISS",
-          "record": "6-1"
+          "record": "7-1"
         },
         "awayTeam": {
           "name": "UL Monroe Warhawks",
           "abbreviation": "ULM",
-          "record": "1-7"
+          "record": "2-7"
         },
         "startTime": "2026-12-06T20:00Z",
         "timeET": "3:00 PM ET",
@@ -1030,7 +1039,7 @@
         "homeTeam": {
           "name": "Baylor Bears",
           "abbreviation": "BAY",
-          "record": "8-1"
+          "record": "9-1"
         },
         "awayTeam": {
           "name": "UTSA Roadrunners",
@@ -1052,12 +1061,12 @@
         "homeTeam": {
           "name": "Pittsburgh Penguins",
           "abbreviation": "PIT",
-          "record": "9-15-2"
+          "record": "10-17-2"
         },
         "awayTeam": {
           "name": "San Jose Sharks",
           "abbreviation": "SJ",
-          "record": "12-15-2"
+          "record": "13-17-2"
         },
         "startTime": "2026-12-06T20:00Z",
         "timeET": "3:00 PM ET",
@@ -1075,7 +1084,7 @@
         "homeTeam": {
           "name": "Atlético Madrid",
           "abbreviation": "ATM",
-          "record": "11-1-2"
+          "record": "11-1-3"
         },
         "awayTeam": {
           "name": "Real Betis",
@@ -1099,12 +1108,12 @@
         "homeTeam": {
           "name": "Windy City Bulls",
           "abbreviation": "WCB",
-          "record": "6-4"
+          "record": "7-4"
         },
         "awayTeam": {
           "name": "Iowa Wolves",
           "abbreviation": "IWA",
-          "record": "3-4"
+          "record": "3-5"
         },
         "startTime": "2026-12-06T20:00Z",
         "timeET": "3:00 PM ET",
@@ -1121,12 +1130,12 @@
         "homeTeam": {
           "name": "Westchester Knicks",
           "abbreviation": "WES",
-          "record": "3-5"
+          "record": "3-6"
         },
         "awayTeam": {
           "name": "College Park Skyhawks",
           "abbreviation": "CPS",
-          "record": "2-6"
+          "record": "3-8"
         },
         "startTime": "2026-12-06T20:00Z",
         "timeET": "3:00 PM ET",
@@ -1148,7 +1157,7 @@
         "awayTeam": {
           "name": "Austin Spurs",
           "abbreviation": "AUS",
-          "record": "9-0"
+          "record": "10-0"
         },
         "startTime": "2026-12-06T20:00Z",
         "timeET": "3:00 PM ET",
@@ -1165,12 +1174,12 @@
         "homeTeam": {
           "name": "Greensboro Swarm",
           "abbreviation": "GBO",
-          "record": "7-2"
+          "record": "8-2"
         },
         "awayTeam": {
           "name": "Delaware Blue Coats",
           "abbreviation": "DEL",
-          "record": "5-4"
+          "record": "6-5"
         },
         "startTime": "2026-12-06T20:00Z",
         "timeET": "3:00 PM ET",
@@ -1187,12 +1196,12 @@
         "homeTeam": {
           "name": "Houston Rockets",
           "abbreviation": "HOU",
-          "record": "15-5"
+          "record": "17-5"
         },
         "awayTeam": {
           "name": "Phoenix Suns",
           "abbreviation": "PHX",
-          "record": "9-10"
+          "record": "10-11"
         },
         "startTime": "2026-12-06T20:30Z",
         "timeET": "3:30 PM ET",
@@ -1204,12 +1213,34 @@
         "venue": "Toyota Center (Houston), Houston, TX"
       },
       {
+        "id": "mls-401937600",
+        "sport": "Soccer",
+        "homeTeam": {
+          "name": "FC Dallas",
+          "abbreviation": "DAL"
+        },
+        "awayTeam": {
+          "name": "St. Louis CITY SC",
+          "abbreviation": "STL"
+        },
+        "startTime": "2026-12-06T20:30Z",
+        "timeET": "3:30 PM ET",
+        "channels": [
+          "FS1",
+          "Apple TV"
+        ],
+        "status": "upcoming",
+        "venue": "Toyota Stadium, Toyota Stadium",
+        "isNational": true,
+        "tournament": "MLS"
+      },
+      {
         "id": "primeiraliga-401885380",
         "sport": "Soccer",
         "homeTeam": {
           "name": "FC Famalicao",
           "abbreviation": "FCF",
-          "record": "3-4-4"
+          "record": "3-4-5"
         },
         "awayTeam": {
           "name": "Académico de Viseu",
@@ -1229,12 +1260,12 @@
         "homeTeam": {
           "name": "South Carolina Gamecocks",
           "abbreviation": "SC",
-          "record": "9-0"
+          "record": "10-0"
         },
         "awayTeam": {
           "name": "Oklahoma State Cowgirls",
           "abbreviation": "OKST",
-          "record": "8-2"
+          "record": "9-2"
         },
         "startTime": "2026-12-06T21:00Z",
         "timeET": "4:00 PM ET",
@@ -1251,12 +1282,12 @@
         "homeTeam": {
           "name": "Louisville Cardinals",
           "abbreviation": "LOU",
-          "record": "11-0"
+          "record": "11-1"
         },
         "awayTeam": {
           "name": "Eastern Kentucky Colonels",
           "abbreviation": "EKU",
-          "record": "7-2"
+          "record": "8-2"
         },
         "startTime": "2026-12-06T21:00Z",
         "timeET": "4:00 PM ET",
@@ -1322,7 +1353,7 @@
         "awayTeam": {
           "name": "Carolina Panthers",
           "abbreviation": "CAR",
-          "record": "5-5"
+          "record": "6-5"
         },
         "startTime": "2026-12-06T21:25Z",
         "timeET": "4:25 PM ET",
@@ -1361,16 +1392,21 @@
         "homeTeam": {
           "name": "Utah Jazz",
           "abbreviation": "UTAH",
-          "record": "4-17"
+          "record": "5-18"
         },
         "awayTeam": {
           "name": "Milwaukee Bucks",
           "abbreviation": "MIL",
-          "record": "3-18"
+          "record": "5-18"
         },
         "startTime": "2026-12-06T22:00Z",
         "timeET": "5:00 PM ET",
-        "channels": [],
+        "channels": [
+          "KJZZ-TV",
+          "Jazz+",
+          "MyMi",
+          "Bucks App"
+        ],
         "status": "upcoming",
         "venue": "Delta Center, Salt Lake City, UT"
       },
@@ -1380,12 +1416,12 @@
         "homeTeam": {
           "name": "Missouri Tigers",
           "abbreviation": "MIZ",
-          "record": "7-1"
+          "record": "7-2"
         },
         "awayTeam": {
           "name": "Kansas Jayhawks",
           "abbreviation": "KU",
-          "record": "7-1"
+          "record": "8-1"
         },
         "startTime": "2026-12-06T22:00Z",
         "timeET": "5:00 PM ET",
@@ -1400,14 +1436,14 @@
         "id": "ncaaw-401918007",
         "sport": "College Basketball",
         "homeTeam": {
-          "name": "TCU Horned Frogs",
-          "abbreviation": "TCU",
-          "record": "10-0"
-        },
-        "awayTeam": {
           "name": "Texas Longhorns",
           "abbreviation": "TEX",
-          "record": "8-0"
+          "record": "9-0"
+        },
+        "awayTeam": {
+          "name": "TCU Horned Frogs",
+          "abbreviation": "TCU",
+          "record": "11-0"
         },
         "startTime": "2026-12-06T22:00Z",
         "timeET": "5:00 PM ET",
@@ -1424,12 +1460,12 @@
         "homeTeam": {
           "name": "St. Louis Blues",
           "abbreviation": "STL",
-          "record": "14-10-3"
+          "record": "15-11-3"
         },
         "awayTeam": {
           "name": "Nashville Predators",
           "abbreviation": "NSH",
-          "record": "14-6-6"
+          "record": "15-8-6"
         },
         "startTime": "2026-12-06T22:00Z",
         "timeET": "5:00 PM ET",
@@ -1449,12 +1485,12 @@
         "homeTeam": {
           "name": "Santa Cruz Warriors",
           "abbreviation": "SCW",
-          "record": "3-4"
+          "record": "3-5"
         },
         "awayTeam": {
           "name": "Salt Lake City Stars",
           "abbreviation": "SLC",
-          "record": "4-4"
+          "record": "6-4"
         },
         "startTime": "2026-12-06T22:00Z",
         "timeET": "5:00 PM ET",
@@ -1473,12 +1509,12 @@
         "homeTeam": {
           "name": "Cleveland Cavaliers",
           "abbreviation": "CLE",
-          "record": "9-11"
+          "record": "10-12"
         },
         "awayTeam": {
           "name": "Orlando Magic",
           "abbreviation": "ORL",
-          "record": "9-10"
+          "record": "10-10"
         },
         "startTime": "2026-12-06T23:00Z",
         "timeET": "6:00 PM ET",
@@ -1494,12 +1530,12 @@
         "homeTeam": {
           "name": "New York Knicks",
           "abbreviation": "NY",
-          "record": "12-8"
+          "record": "12-10"
         },
         "awayTeam": {
           "name": "Washington Wizards",
           "abbreviation": "WSH",
-          "record": "7-13"
+          "record": "7-15"
         },
         "startTime": "2026-12-06T23:00Z",
         "timeET": "6:00 PM ET",
@@ -1515,7 +1551,7 @@
         "homeTeam": {
           "name": "Oregon Ducks",
           "abbreviation": "ORE",
-          "record": "8-2"
+          "record": "9-2"
         },
         "awayTeam": {
           "name": "UCLA Bruins",
@@ -1537,12 +1573,12 @@
         "homeTeam": {
           "name": "Rip City Remix",
           "abbreviation": "RCITY",
-          "record": "3-4"
+          "record": "4-5"
         },
         "awayTeam": {
           "name": "Coachella Valley Lakers",
           "abbreviation": "CVL",
-          "record": "7-2"
+          "record": "7-3"
         },
         "startTime": "2026-12-06T23:00Z",
         "timeET": "6:00 PM ET",
@@ -1553,22 +1589,44 @@
         "venue": "Chiles Center, Portland, OR"
       },
       {
+        "id": "mls-401937447",
+        "sport": "Soccer",
+        "homeTeam": {
+          "name": "Vancouver Whitecaps",
+          "abbreviation": "VAN"
+        },
+        "awayTeam": {
+          "name": "San Jose Earthquakes",
+          "abbreviation": "SJ"
+        },
+        "startTime": "2026-12-06T23:30Z",
+        "timeET": "6:30 PM ET",
+        "channels": [
+          "Apple TV"
+        ],
+        "status": "upcoming",
+        "venue": "BC Place, Vancouver",
+        "isNational": true,
+        "tournament": "MLS"
+      },
+      {
         "id": "nba-401937100",
         "sport": "NBA",
         "homeTeam": {
           "name": "Minnesota Timberwolves",
           "abbreviation": "MIN",
-          "record": "15-6"
+          "record": "17-6"
         },
         "awayTeam": {
           "name": "LA Clippers",
           "abbreviation": "LAC",
-          "record": "4-15"
+          "record": "5-16"
         },
         "startTime": "2026-12-07T00:00Z",
         "timeET": "7:00 PM ET",
         "channels": [
-          "DAZN MIN"
+          "DAZN MIN",
+          "ClipperVision"
         ],
         "status": "upcoming",
         "venue": "Target Center, Minneapolis, MN"
@@ -1579,12 +1637,12 @@
         "homeTeam": {
           "name": "Oklahoma City Thunder",
           "abbreviation": "OKC",
-          "record": "10-10"
+          "record": "11-11"
         },
         "awayTeam": {
           "name": "Los Angeles Lakers",
           "abbreviation": "LAL",
-          "record": "16-4"
+          "record": "17-5"
         },
         "startTime": "2026-12-07T00:00Z",
         "timeET": "7:00 PM ET",
@@ -1603,12 +1661,12 @@
         "homeTeam": {
           "name": "Tennessee Volunteers",
           "abbreviation": "TENN",
-          "record": "7-1"
+          "record": "8-1"
         },
         "awayTeam": {
           "name": "NC State Wolfpack",
           "abbreviation": "NCSU",
-          "record": "7-1"
+          "record": "7-2"
         },
         "startTime": "2026-12-07T00:00Z",
         "timeET": "7:00 PM ET",
@@ -1625,12 +1683,12 @@
         "homeTeam": {
           "name": "Montreal Canadiens",
           "abbreviation": "MTL",
-          "record": "14-9-4"
+          "record": "15-10-5"
         },
         "awayTeam": {
           "name": "Ottawa Senators",
           "abbreviation": "OTT",
-          "record": "17-8-3"
+          "record": "19-9-3"
         },
         "startTime": "2026-12-07T00:00Z",
         "timeET": "7:00 PM ET",
@@ -1647,12 +1705,12 @@
         "homeTeam": {
           "name": "Chicago Blackhawks",
           "abbreviation": "CHI",
-          "record": "11-14-2"
+          "record": "12-16-2"
         },
         "awayTeam": {
           "name": "Edmonton Oilers",
           "abbreviation": "EDM",
-          "record": "18-7-4"
+          "record": "20-7-4"
         },
         "startTime": "2026-12-07T00:00Z",
         "timeET": "7:00 PM ET",
@@ -1670,12 +1728,12 @@
         "homeTeam": {
           "name": "California Golden Bears",
           "abbreviation": "CAL",
-          "record": "6-2"
+          "record": "7-2"
         },
         "awayTeam": {
           "name": "Vanderbilt Commodores",
           "abbreviation": "VAN",
-          "record": "8-0"
+          "record": "9-0"
         },
         "startTime": "2026-12-07T01:00Z",
         "timeET": "8:00 PM ET",
@@ -1692,12 +1750,12 @@
         "homeTeam": {
           "name": "Anaheim Ducks",
           "abbreviation": "ANA",
-          "record": "12-15-1"
+          "record": "13-15-2"
         },
         "awayTeam": {
           "name": "Winnipeg Jets",
           "abbreviation": "WPG",
-          "record": "14-10-4"
+          "record": "14-12-5"
         },
         "startTime": "2026-12-07T01:00Z",
         "timeET": "8:00 PM ET",
@@ -1715,12 +1773,12 @@
         "homeTeam": {
           "name": "Seattle Kraken",
           "abbreviation": "SEA",
-          "record": "12-10-2"
+          "record": "13-12-2"
         },
         "awayTeam": {
           "name": "Buffalo Sabres",
           "abbreviation": "BUF",
-          "record": "11-11-4"
+          "record": "13-11-5"
         },
         "startTime": "2026-12-07T01:00Z",
         "timeET": "8:00 PM ET",
@@ -1762,12 +1820,12 @@
         "homeTeam": {
           "name": "Denver Nuggets",
           "abbreviation": "DEN",
-          "record": "11-7"
+          "record": "11-9"
         },
         "awayTeam": {
           "name": "Sacramento Kings",
           "abbreviation": "SAC",
-          "record": "2-17"
+          "record": "2-19"
         },
         "startTime": "2026-12-07T02:00Z",
         "timeET": "9:00 PM ET",
@@ -1781,12 +1839,12 @@
         "homeTeam": {
           "name": "San Diego Clippers",
           "abbreviation": "SAN",
-          "record": "6-2"
+          "record": "7-3"
         },
         "awayTeam": {
           "name": "Stockton Kings",
           "abbreviation": "STO",
-          "record": "3-5"
+          "record": "4-6"
         },
         "startTime": "2026-12-07T02:00Z",
         "timeET": "9:00 PM ET",
@@ -1795,62 +1853,66 @@
         ],
         "status": "upcoming",
         "venue": "Frontwave Arena, Oceanside, CA"
+      },
+      {
+        "id": "ligamx-401931987",
+        "sport": "Soccer",
+        "homeTeam": {
+          "name": "Guadalajara",
+          "abbreviation": "GDL"
+        },
+        "awayTeam": {
+          "name": "Monterrey",
+          "abbreviation": "MTY"
+        },
+        "startTime": "2026-12-07T02:07Z",
+        "timeET": "9:07 PM ET",
+        "channels": [],
+        "status": "upcoming",
+        "venue": "Estadio Akron, Guadalajara",
+        "tournament": "Liga MX"
       }
     ],
-    "lastUpdated": "2026-11-30T04:30:04.396Z"
+    "lastUpdated": "2026-12-06T11:00:04.014Z"
   },
   "social": {
-    "caption": "🏟️ What's On Tonight — Sunday, December 6, 2026\n\n⛳ Golf  ·  🏎️ F1  ·  🏀 International Basketball  ·  ⚽ Soccer  ·  🏀 College Basketball  ·  🏈 NFL  ·  🏒 NHL  ·  🏀 NBA\n\n83 games on tonight — swipe to see the full schedule with channel info!\n\nKnow where to watch. Every game. Every channel.\n📲 Follow @any_and_all_sports for daily schedules!\n\n— — — — — — — — — —\n\n#AnyAndAllSports #WhatsOnTonight #SportsTonight\n#SportsSchedule #SportsTV #SportsTVSchedule #WatchSports\n#WhereToWatch #GameTonight #SportsOnTV #LiveSports\n\n#Golf #PGA #PGATour #LPGA #LIVGolf #ChampionsTour #DPWorldTour\n#F1 #Formula1 #F1Racing #GrandPrix\n#FIBA #EuroLeague #InternationalBasketball #BasketballWorldCup\n#Soccer #Football #PremierLeague #LaLiga #SerieA #Bundesliga #MLS #UCL #ChampionsLeague\n#MarchMadness #CollegeBasketball #NCAAB #NCAABasketball #CollegeHoops #FinalFour\n#NFL #NFLTonight #Football #NFLSunday #MondayNightFootball #TNF\n#NHL #NHLTonight #Hockey #StanleyCup #NHLonTNT #NHLonESPN\n#NBA #NBATonight #NBABasketball #NBAonESPN #NBAonTNT\n\n#NBA #NFL #MLB #NHL #Soccer #Golf #UFC #Tennis #F1\n#CollegeBasketball #MarchMadness #WNBA #NASCAR\n#ESPN #FOXSports #TNT #NBC #Peacock #AppleTV #Netflix\n#SportsContent #SportsMedia #SportsNews #DailySports",
+    "caption": "Sunday’s slate is loaded: golf all morning, a stacked soccer window, plus NBA, NHL, college hoops, NFL and international basketball. Watch on NBC, Golf Channel, Peacock, ESPN+, Paramount+, CBSSN and more. Follow @any_and_all_sports for the daily schedule.",
     "hashtags": [
-      "#AnyAndAllSports",
-      "#WhatsOnTonight",
-      "#SportsTonight",
       "#SportsSchedule",
-      "#SportsTV",
-      "#SportsTVSchedule",
-      "#WatchSports",
-      "#WhereToWatch",
-      "#GameTonight",
-      "#SportsOnTV",
-      "#LiveSports",
+      "#NBA",
+      "#NHL",
       "#Golf",
-      "#PGA",
-      "#PGATour",
-      "#LPGA",
-      "#LIVGolf",
-      "#ChampionsTour",
-      "#DPWorldTour",
-      "#F1",
-      "#Formula1",
-      "#F1Racing",
-      "#GrandPrix",
-      "#FIBA",
-      "#EuroLeague"
+      "#Soccer",
+      "#PremierLeague",
+      "#LaLiga",
+      "#SerieA",
+      "#Eredivisie",
+      "#NFL",
+      "#CollegeBasketball",
+      "#WNBA",
+      "#MLS",
+      "#AnyAndAllSports"
     ],
     "slides": [
       {
-        "title": "What's On Tonight",
-        "body": "83 events across Golf, F1, International Basketball, Soccer, College Basketball, NFL, NHL, NBA."
+        "title": "Morning Golf",
+        "body": "Hero World Challenge, Skechers World Champions Cup, Australian Open and Nedbank Golf Challenge all tee off at 12:00 AM ET."
       },
       {
-        "title": "Game 1",
-        "body": "PGA Tour at Hero World Challenge 12:00 AM ET on NBC / Golf Chnl"
+        "title": "Early Soccer Start",
+        "body": "Eredivisie, Serie A and Championship action begins at 6:15 AM ET. Check ESPN+, Paramount+ and CBSSN."
       },
       {
-        "title": "Game 2",
-        "body": "Champions Tour at Skechers World Champions Cup 12:00 AM ET on ABC / ESPN2"
+        "title": "Premier League & More",
+        "body": "Fulham-Everton and Sunderland-Newcastle hit Peacock at 9:00 AM ET, with Lyon-Troyes on beIN Sports."
       },
       {
-        "title": "Game 3",
-        "body": "DP World Tour at Capital.com Australian Open 12:00 AM ET on Golf Chnl"
+        "title": "Top Matchups",
+        "body": "Real Madrid at Athletic Club (ESPN+) at 10:15 AM ET and Dortmund-Schalke on USA Net / Fandango at 9:30 AM ET."
       },
       {
-        "title": "Game 4",
-        "body": "DP World Tour at Nedbank Golf Challenge 12:00 AM ET on Golf Chnl"
-      },
-      {
-        "title": "Game 5",
-        "body": "Formula 1 at Etihad Airways Abu Dhabi Grand Prix 4:30 AM ET on Apple TV"
+        "title": "Watch & Follow",
+        "body": "Use the listed channels and streaming apps all day, and follow @any_and_all_sports for the next slate."
       }
     ],
     "pngFiles": [
@@ -1872,5 +1934,5 @@
       "slide-16.png"
     ]
   },
-  "lastUpdated": "2026-11-30T04:51:17.727Z"
+  "lastUpdated": "2026-12-06T11:03:10.456Z"
 }
