@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-08",
+  "scheduleHash": "06f62fe5a5762178da34a5e4795a2dfe85b19ab566b11421ce620b41c3a671ae",
+  "reason": "weekly",
+  "source": "deterministic",
+  "generatedAt": "2026-12-07T04:36:17.245Z",
+  "model": null,
+  "maxOutputTokens": 1200,
+  "openAiUsage": null
+}
