@@ -395,7 +395,8 @@
         "startTime": "2026-12-08T23:30Z",
         "timeET": "6:30 PM ET",
         "channels": [
-          "ESPN"
+          "ESPN",
+          "ERADM"
         ],
         "status": "upcoming",
         "venue": "Madison Square Garden, New York, NY",
@@ -439,32 +440,11 @@
         "startTime": "2026-12-09T00:00Z",
         "timeET": "7:00 PM ET",
         "channels": [
-          "Amazon Prime"
+          "Amazon Prime",
+          "ERADM"
         ],
         "status": "upcoming",
         "venue": "State Farm Arena, Atlanta, GA",
-        "isNational": true
-      },
-      {
-        "id": "ncaam-401920431",
-        "sport": "College Basketball",
-        "homeTeam": {
-          "name": "Virginia Cavaliers",
-          "abbreviation": "UVA",
-          "record": "9-1"
-        },
-        "awayTeam": {
-          "name": "Bethune-Cookman Wildcats",
-          "abbreviation": "BCU",
-          "record": "1-8"
-        },
-        "startTime": "2026-12-09T00:00Z",
-        "timeET": "7:00 PM ET",
-        "channels": [
-          "ACC Network"
-        ],
-        "status": "upcoming",
-        "venue": "John Paul Jones Arena, Charlottesville, VA",
         "isNational": true
       },
       {
@@ -487,6 +467,28 @@
         ],
         "status": "upcoming",
         "venue": "The Barn by Blue Cross and Blue Shield of Minnesota, Minneapolis, MN",
+        "isNational": true
+      },
+      {
+        "id": "ncaam-401920431",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Virginia Cavaliers",
+          "abbreviation": "UVA",
+          "record": "9-1"
+        },
+        "awayTeam": {
+          "name": "Bethune-Cookman Wildcats",
+          "abbreviation": "BCU",
+          "record": "1-8"
+        },
+        "startTime": "2026-12-09T00:00Z",
+        "timeET": "7:00 PM ET",
+        "channels": [
+          "ACC Network"
+        ],
+        "status": "upcoming",
+        "venue": "John Paul Jones Arena, Charlottesville, VA",
         "isNational": true
       },
       {
@@ -592,7 +594,7 @@
         "awayTeam": {
           "name": "New York Rangers",
           "abbreviation": "NYR",
-          "record": "15-12-2"
+          "record": "15-13-2"
         },
         "startTime": "2026-12-09T00:00Z",
         "timeET": "7:00 PM ET",
@@ -819,7 +821,7 @@
         "awayTeam": {
           "name": "Colorado Avalanche",
           "abbreviation": "COL",
-          "record": "19-7-3"
+          "record": "20-7-3"
         },
         "startTime": "2026-12-09T01:00Z",
         "timeET": "8:00 PM ET",
@@ -917,7 +919,8 @@
         "startTime": "2026-12-09T02:00Z",
         "timeET": "9:00 PM ET",
         "channels": [
-          "ESPN"
+          "ESPN",
+          "ERADM"
         ],
         "status": "upcoming",
         "venue": "Madison Square Garden, New York, NY",
@@ -951,12 +954,12 @@
         "homeTeam": {
           "name": "Mexico City Capitanes",
           "abbreviation": "MXC",
-          "record": "4-6"
+          "record": "4-7"
         },
         "awayTeam": {
           "name": "Rio Grande Valley Vipers",
           "abbreviation": "RGV",
-          "record": "6-4"
+          "record": "7-4"
         },
         "startTime": "2026-12-09T02:00Z",
         "timeET": "9:00 PM ET",
@@ -984,7 +987,8 @@
         "startTime": "2026-12-09T02:30Z",
         "timeET": "9:30 PM ET",
         "channels": [
-          "Amazon Prime"
+          "Amazon Prime",
+          "ERADM"
         ],
         "status": "upcoming",
         "venue": "FedExForum, Memphis, TN",
@@ -1060,60 +1064,47 @@
         "isNational": true
       }
     ],
-    "lastUpdated": "2026-12-07T04:30:02.459Z"
+    "lastUpdated": "2026-12-08T11:00:06.147Z"
   },
   "social": {
-    "caption": "🏟️ What's On Tonight — Tuesday, December 8, 2026\n\n⚽ Soccer  ·  🏀 College Basketball  ·  🏀 NBA  ·  🏒 NHL  ·  🏀 International Basketball\n\n47 games on tonight — swipe to see the full schedule with channel info!\n\nKnow where to watch. Every game. Every channel.\n📲 Follow @any_and_all_sports for daily schedules!\n\n— — — — — — — — — —\n\n#AnyAndAllSports #WhatsOnTonight #SportsTonight\n#SportsSchedule #SportsTV #SportsTVSchedule #WatchSports\n#WhereToWatch #GameTonight #SportsOnTV #LiveSports\n\n#Soccer #Football #PremierLeague #LaLiga #SerieA #Bundesliga #MLS #UCL #ChampionsLeague\n#MarchMadness #CollegeBasketball #NCAAB #NCAABasketball #CollegeHoops #FinalFour\n#NBA #NBATonight #NBABasketball #NBAonESPN #NBAonTNT\n#NHL #NHLTonight #Hockey #StanleyCup #NHLonTNT #NHLonESPN\n#FIBA #EuroLeague #InternationalBasketball #BasketballWorldCup\n\n#NBA #NFL #MLB #NHL #Soccer #Golf #UFC #Tennis #F1\n#CollegeBasketball #MarchMadness #WNBA #NASCAR\n#ESPN #FOXSports #TNT #NBC #Peacock #AppleTV #Netflix\n#SportsContent #SportsMedia #SportsNews #DailySports",
+    "caption": "Tuesday is loaded: UEFA Champions League and EFL Championship lead the soccer slate, plus Alabama-Houston in college hoops. Check Paramount+ for most matches and ESPN for Alabama vs Houston. Full day, all times ET. Follow @any_and_all_sports for daily schedules.",
     "hashtags": [
-      "#AnyAndAllSports",
-      "#WhatsOnTonight",
-      "#SportsTonight",
       "#SportsSchedule",
-      "#SportsTV",
-      "#SportsTVSchedule",
-      "#WatchSports",
-      "#WhereToWatch",
-      "#GameTonight",
-      "#SportsOnTV",
-      "#LiveSports",
       "#Soccer",
-      "#Football",
-      "#PremierLeague",
-      "#LaLiga",
-      "#SerieA",
-      "#Bundesliga",
-      "#MLS",
       "#UCL",
-      "#ChampionsLeague",
-      "#MarchMadness",
+      "#EFLChampionship",
       "#CollegeBasketball",
-      "#NCAAB",
-      "#NCAABasketball"
+      "#NBA",
+      "#NHL",
+      "#MLB",
+      "#MLS",
+      "#WNBA",
+      "#EPL",
+      "#LaLiga",
+      "#Golf",
+      "#ParamountPlus",
+      "#ESPN"
     ],
     "slides": [
       {
-        "title": "What's On Tonight",
-        "body": "47 events across Soccer, College Basketball, NBA, NHL, International Basketball."
+        "title": "Tuesday Schedule",
+        "body": "Big day of soccer, plus Alabama at Houston in college hoops."
       },
       {
-        "title": "Game 1",
-        "body": "Feyenoord Rotterdam at Viking FK 12:45 PM ET on Paramount+"
+        "title": "Top Soccer Window",
+        "body": "UCL and EFL action starts at 12:45 PM ET and runs through 3:00 PM ET."
       },
       {
-        "title": "Game 2",
-        "body": "Sabah FK at Villarreal 12:45 PM ET on Paramount+"
+        "title": "Where to Watch",
+        "body": "Most UCL matches are on Paramount+. Alabama-Houston is on ESPN and ERADM."
       },
       {
-        "title": "Game 3",
-        "body": "Norwich City at Blackburn Rovers 2:45 PM ET on Check listings"
+        "title": "Featured Matchup",
+        "body": "Alabama Crimson Tide at Houston Cougars — 6:30 PM ET."
       },
       {
-        "title": "Game 4",
-        "body": "Sheffield United at Millwall 2:45 PM ET on Check listings"
-      },
-      {
-        "title": "Game 5",
-        "body": "Wolverhampton Wanderers at Queens Park Rangers 2:45 PM ET on Paramount+"
+        "title": "Follow for Daily Posts",
+        "body": "Follow @any_and_all_sports for the full schedule every day."
       }
     ],
     "pngFiles": [
@@ -1128,5 +1119,5 @@
       "slide-9.png"
     ]
   },
-  "lastUpdated": "2026-12-07T04:36:17.245Z"
+  "lastUpdated": "2026-12-08T11:03:12.861Z"
 }
