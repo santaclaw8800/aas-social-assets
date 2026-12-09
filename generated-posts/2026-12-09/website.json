@@ -4,46 +4,6 @@
     "date": "2026-12-09",
     "games": [
       {
-        "id": "nbl-401875303",
-        "sport": "International Basketball",
-        "homeTeam": {
-          "name": "Cairns Taipans",
-          "abbreviation": "CNS",
-          "record": "10-7"
-        },
-        "awayTeam": {
-          "name": "Adelaide 36ers",
-          "abbreviation": "ADL",
-          "record": "8-8"
-        },
-        "startTime": "2026-12-09T08:30Z",
-        "timeET": "3:30 AM ET",
-        "channels": [],
-        "status": "upcoming"
-      },
-      {
-        "id": "ncaaw-401906099",
-        "sport": "College Basketball",
-        "homeTeam": {
-          "name": "North Carolina Tar Heels",
-          "abbreviation": "UNC",
-          "record": "8-3"
-        },
-        "awayTeam": {
-          "name": "Winthrop Eagles",
-          "abbreviation": "WIN",
-          "record": "5-6"
-        },
-        "startTime": "2026-12-09T16:00Z",
-        "timeET": "11:00 AM ET",
-        "channels": [
-          "ACCNX"
-        ],
-        "status": "upcoming",
-        "venue": "Carmichael Arena, Chapel Hill, NC",
-        "isNational": true
-      },
-      {
         "id": "gleague-401914670",
         "sport": "International Basketball",
         "homeTeam": {
@@ -305,6 +265,7 @@
         "startTime": "2026-12-09T20:00Z",
         "timeET": "3:00 PM ET",
         "channels": [
+          "CBSSN",
           "Paramount+"
         ],
         "status": "upcoming",
@@ -449,6 +410,28 @@
         "isNational": true
       },
       {
+        "id": "ncaaw-401916021",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Virginia Tech Hokies",
+          "abbreviation": "VT",
+          "record": "10-0"
+        },
+        "awayTeam": {
+          "name": "App State Mountaineers",
+          "abbreviation": "APP",
+          "record": "6-3"
+        },
+        "startTime": "2026-12-09T23:00Z",
+        "timeET": "6:00 PM ET",
+        "channels": [
+          "ACCNX"
+        ],
+        "status": "upcoming",
+        "venue": "Cassell Coliseum, Blacksburg, VA",
+        "isNational": true
+      },
+      {
         "id": "ncaaw-401927084",
         "sport": "College Basketball",
         "homeTeam": {
@@ -502,7 +485,7 @@
         "awayTeam": {
           "name": "SIU Edwardsville Cougars",
           "abbreviation": "SIUE",
-          "record": "5-5"
+          "record": "6-5"
         },
         "startTime": "2026-12-10T00:00Z",
         "timeET": "7:00 PM ET",
@@ -519,7 +502,7 @@
         "homeTeam": {
           "name": "New Jersey Devils",
           "abbreviation": "NJ",
-          "record": "22-8-0"
+          "record": "23-8-0"
         },
         "awayTeam": {
           "name": "Detroit Red Wings",
@@ -610,12 +593,12 @@
         "homeTeam": {
           "name": "Salt Lake City Stars",
           "abbreviation": "SLC",
-          "record": "6-5"
+          "record": "7-5"
         },
         "awayTeam": {
           "name": "Santa Cruz Warriors",
           "abbreviation": "SCW",
-          "record": "4-5"
+          "record": "4-6"
         },
         "startTime": "2026-12-10T01:00Z",
         "timeET": "8:00 PM ET",
@@ -705,7 +688,7 @@
         "awayTeam": {
           "name": "San Jose Sharks",
           "abbreviation": "SJ",
-          "record": "13-17-3"
+          "record": "14-17-3"
         },
         "startTime": "2026-12-10T02:30Z",
         "timeET": "9:30 PM ET",
@@ -740,60 +723,47 @@
         "isNational": true
       }
     ],
-    "lastUpdated": "2026-12-07T04:30:02.943Z"
+    "lastUpdated": "2026-12-09T11:00:04.574Z"
   },
   "social": {
-    "caption": "🏟️ What's On Tonight — Wednesday, December 9, 2026\n\n🏀 International Basketball  ·  🏀 College Basketball  ·  ⚽ Soccer  ·  🏒 NHL\n\n33 games on tonight — swipe to see the full schedule with channel info!\n\nKnow where to watch. Every game. Every channel.\n📲 Follow @any_and_all_sports for daily schedules!\n\n— — — — — — — — — —\n\n#AnyAndAllSports #WhatsOnTonight #SportsTonight\n#SportsSchedule #SportsTV #SportsTVSchedule #WatchSports\n#WhereToWatch #GameTonight #SportsOnTV #LiveSports\n\n#FIBA #EuroLeague #InternationalBasketball #BasketballWorldCup\n#MarchMadness #CollegeBasketball #NCAAB #NCAABasketball #CollegeHoops #FinalFour\n#Soccer #Football #PremierLeague #LaLiga #SerieA #Bundesliga #MLS #UCL #ChampionsLeague\n#NHL #NHLTonight #Hockey #StanleyCup #NHLonTNT #NHLonESPN\n\n#NBA #NFL #MLB #NHL #Soccer #Golf #UFC #Tennis #F1\n#CollegeBasketball #MarchMadness #WNBA #NASCAR\n#ESPN #FOXSports #TNT #NBC #Peacock #AppleTV #Netflix\n#SportsContent #SportsMedia #SportsNews #DailySports",
+    "caption": "Wednesday is stacked: college hoops, a loaded soccer slate, and NHL. Watch on Paramount+, ESPN+, ESPN2, CBSSN, NBA App, Monumental+, and ESPN Deportes. Follow @any_and_all_sports for daily schedules and quick watch info.",
     "hashtags": [
-      "#AnyAndAllSports",
-      "#WhatsOnTonight",
-      "#SportsTonight",
       "#SportsSchedule",
-      "#SportsTV",
-      "#SportsTVSchedule",
-      "#WatchSports",
-      "#WhereToWatch",
-      "#GameTonight",
-      "#SportsOnTV",
-      "#LiveSports",
-      "#FIBA",
-      "#EuroLeague",
-      "#InternationalBasketball",
-      "#BasketballWorldCup",
-      "#MarchMadness",
+      "#TodayInSports",
+      "#NBA",
+      "#NHL",
       "#CollegeBasketball",
-      "#NCAAB",
-      "#NCAABasketball",
-      "#CollegeHoops",
-      "#FinalFour",
       "#Soccer",
-      "#Football",
-      "#PremierLeague"
+      "#LaLiga",
+      "#UEFAChampionsLeague",
+      "#EFLChampionship",
+      "#ESPNPlus",
+      "#ParamountPlus",
+      "#CBSSN",
+      "#ESPN2",
+      "#NBAApp",
+      "#AnyAndAllSports"
     ],
     "slides": [
       {
-        "title": "What's On Tonight",
-        "body": "33 events across International Basketball, College Basketball, Soccer, NHL."
+        "title": "Wednesday Sports Schedule",
+        "body": "Big day across hoops, soccer, and hockey. Check times and streaming below."
       },
       {
-        "title": "Game 1",
-        "body": "Adelaide 36ers at Cairns Taipans 3:30 AM ET on Check listings"
+        "title": "Top Soccer Matches",
+        "body": "Real Madrid at Arsenal, Inter at Dortmund, Porto at Liverpool, and more at 3:00 PM ET."
       },
       {
-        "title": "Game 2",
-        "body": "Winthrop Eagles at North Carolina Tar Heels 11:00 AM ET on ACCNX"
+        "title": "La Liga Spotlight",
+        "body": "Athletic Club at Rayo Vallecano at 2:00 PM ET on ESPN Deportes and ESPN+."
       },
       {
-        "title": "Game 3",
-        "body": "College Park Skyhawks at Capital City Go-Go 11:30 AM ET on NBA App / Monumental+"
+        "title": "Hoops to Start the Day",
+        "body": "Skyhawks at Go-Go at 11:30 AM ET. Texas Southern at Baylor at 12:00 PM ET on ESPN+."
       },
       {
-        "title": "Game 4",
-        "body": "Texas Southern Tigers at Baylor Bears 12:00 PM ET on ESPN+"
-      },
-      {
-        "title": "Game 5",
-        "body": "Como at Real Betis 12:45 PM ET on Paramount+"
+        "title": "Watch Info",
+        "body": "Stream on Paramount+, ESPN+, ESPN2, CBSSN, NBA App, and Monumental+. Follow @any_and_all_sports."
       }
     ],
     "pngFiles": [
@@ -806,5 +776,5 @@
       "slide-7.png"
     ]
   },
-  "lastUpdated": "2026-12-07T04:39:17.871Z"
+  "lastUpdated": "2026-12-09T11:00:12.112Z"
 }

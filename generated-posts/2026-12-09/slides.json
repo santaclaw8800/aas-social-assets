@@ -2,28 +2,24 @@
   "date": "2026-12-09",
   "slides": [
     {
-      "title": "What's On Tonight",
-      "body": "33 events across International Basketball, College Basketball, Soccer, NHL."
+      "title": "Wednesday Sports Schedule",
+      "body": "Big day across hoops, soccer, and hockey. Check times and streaming below."
     },
     {
-      "title": "Game 1",
-      "body": "Adelaide 36ers at Cairns Taipans 3:30 AM ET on Check listings"
+      "title": "Top Soccer Matches",
+      "body": "Real Madrid at Arsenal, Inter at Dortmund, Porto at Liverpool, and more at 3:00 PM ET."
     },
     {
-      "title": "Game 2",
-      "body": "Winthrop Eagles at North Carolina Tar Heels 11:00 AM ET on ACCNX"
+      "title": "La Liga Spotlight",
+      "body": "Athletic Club at Rayo Vallecano at 2:00 PM ET on ESPN Deportes and ESPN+."
     },
     {
-      "title": "Game 3",
-      "body": "College Park Skyhawks at Capital City Go-Go 11:30 AM ET on NBA App / Monumental+"
+      "title": "Hoops to Start the Day",
+      "body": "Skyhawks at Go-Go at 11:30 AM ET. Texas Southern at Baylor at 12:00 PM ET on ESPN+."
     },
     {
-      "title": "Game 4",
-      "body": "Texas Southern Tigers at Baylor Bears 12:00 PM ET on ESPN+"
-    },
-    {
-      "title": "Game 5",
-      "body": "Como at Real Betis 12:45 PM ET on Paramount+"
+      "title": "Watch Info",
+      "body": "Stream on Paramount+, ESPN+, ESPN2, CBSSN, NBA App, and Monumental+. Follow @any_and_all_sports."
     }
   ],
   "pngFiles": [
@@ -35,5 +31,5 @@
     "slide-6.png",
     "slide-7.png"
   ],
-  "generatedAt": "2026-12-07T04:39:17.871Z"
+  "generatedAt": "2026-12-09T11:00:12.112Z"
 }
