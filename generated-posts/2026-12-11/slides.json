@@ -2,28 +2,24 @@
   "date": "2026-12-11",
   "slides": [
     {
-      "title": "What's On Tonight",
-      "body": "26 events across Golf, International Basketball, Soccer, College Basketball, NHL, NBA."
+      "title": "All-day golf",
+      "body": "PGA Tour Q-School and the Mauritius Open start at 12:00 AM ET on Golf Channel."
     },
     {
-      "title": "Game 1",
-      "body": "PGA Tour at PGA Tour Q-School presented by Korn Ferry 12:00 AM ET on Golf Chnl"
+      "title": "Soccer in the afternoon",
+      "body": "Sevilla at Elche leads the slate at 3:00 PM ET on ESPN Deportes and ESPN+."
     },
     {
-      "title": "Game 2",
-      "body": "DP World Tour at AfrAsia Bank Mauritius Open 12:00 AM ET on Check listings"
+      "title": "NHL at 7 ET",
+      "body": "Rangers-Red Wings, Flames-Flyers, and Islanders-Hurricanes all drop at 7:00 PM ET."
     },
     {
-      "title": "Game 3",
-      "body": "Sydney Kings at New Zealand Breakers 1:30 AM ET on Check listings"
+      "title": "NBA prime time",
+      "body": "Spurs at Celtics tips at 8:00 PM ET on Amazon Prime and ERADM."
     },
     {
-      "title": "Game 4",
-      "body": "Schalke 04 at Hamburg SV 2:30 PM ET on Check listings"
-    },
-    {
-      "title": "Game 5",
-      "body": "Frosinone at Udinese 2:45 PM ET on Paramount+"
+      "title": "Follow the schedule",
+      "body": "Stay on top of every daily slate with @any_and_all_sports."
     }
   ],
   "pngFiles": [
@@ -33,5 +29,5 @@
     "slide-4.png",
     "slide-5.png"
   ],
-  "generatedAt": "2026-12-07T04:45:19.199Z"
+  "generatedAt": "2026-12-11T11:00:10.739Z"
 }

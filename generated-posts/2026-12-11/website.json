@@ -17,7 +17,7 @@
         "channels": [
           "Golf Chnl"
         ],
-        "status": "upcoming",
+        "status": "live",
         "isNational": true,
         "tournament": "PGA Tour"
       },
@@ -33,26 +33,8 @@
         "startTime": "2026-12-10T05:00Z",
         "timeET": "12:00 AM ET",
         "channels": [],
-        "status": "upcoming",
+        "status": "live",
         "tournament": "DP World Tour"
-      },
-      {
-        "id": "nbl-401875346",
-        "sport": "International Basketball",
-        "homeTeam": {
-          "name": "New Zealand Breakers",
-          "abbreviation": "NZL",
-          "record": "5-12"
-        },
-        "awayTeam": {
-          "name": "Sydney Kings",
-          "abbreviation": "SYD",
-          "record": "9-7"
-        },
-        "startTime": "2026-12-11T06:30Z",
-        "timeET": "1:30 AM ET",
-        "channels": [],
-        "status": "upcoming"
       },
       {
         "id": "bundesliga-401884704",
@@ -69,9 +51,12 @@
         },
         "startTime": "2026-12-11T19:30Z",
         "timeET": "2:30 PM ET",
-        "channels": [],
+        "channels": [
+          "USA Net"
+        ],
         "status": "upcoming",
         "venue": "Volksparkstadion, Hamburg Norderstedt",
+        "isNational": true,
         "tournament": "Bundesliga"
       },
       {
@@ -112,9 +97,12 @@
         },
         "startTime": "2026-12-11T19:45Z",
         "timeET": "2:45 PM ET",
-        "channels": [],
+        "channels": [
+          "beIn Sports"
+        ],
         "status": "upcoming",
         "venue": "Stade de l'Abbé-Deschamps, Auxerre",
+        "isNational": true,
         "tournament": "Ligue 1"
       },
       {
@@ -128,7 +116,7 @@
         "awayTeam": {
           "name": "Sevilla",
           "abbreviation": "SEV",
-          "record": "6-4-4"
+          "record": "7-4-4"
         },
         "startTime": "2026-12-11T20:00Z",
         "timeET": "3:00 PM ET",
@@ -147,12 +135,12 @@
         "homeTeam": {
           "name": "Bolton Wanderers",
           "abbreviation": "BOL",
-          "record": "7-3-9"
+          "record": "8-3-9"
         },
         "awayTeam": {
           "name": "Wrexham",
           "abbreviation": "WXM",
-          "record": "6-8-5"
+          "record": "7-8-5"
         },
         "startTime": "2026-12-11T20:00Z",
         "timeET": "3:00 PM ET",
@@ -190,12 +178,12 @@
         "homeTeam": {
           "name": "Maryland Terrapins",
           "abbreviation": "MD",
-          "record": "7-2"
+          "record": "8-2"
         },
         "awayTeam": {
           "name": "Michigan Wolverines",
           "abbreviation": "MICH",
-          "record": "9-0"
+          "record": "10-0"
         },
         "startTime": "2026-12-12T00:00Z",
         "timeET": "7:00 PM ET",
@@ -212,12 +200,12 @@
         "homeTeam": {
           "name": "Detroit Red Wings",
           "abbreviation": "DET",
-          "record": "10-16-3"
+          "record": "10-17-3"
         },
         "awayTeam": {
           "name": "New York Rangers",
           "abbreviation": "NYR",
-          "record": "15-12-2"
+          "record": "15-14-2"
         },
         "startTime": "2026-12-12T00:00Z",
         "timeET": "7:00 PM ET",
@@ -236,12 +224,12 @@
         "homeTeam": {
           "name": "Philadelphia Flyers",
           "abbreviation": "PHI",
-          "record": "10-16-6"
+          "record": "10-17-6"
         },
         "awayTeam": {
           "name": "Calgary Flames",
           "abbreviation": "CGY",
-          "record": "12-17-2"
+          "record": "14-17-2"
         },
         "startTime": "2026-12-12T00:00Z",
         "timeET": "7:00 PM ET",
@@ -259,12 +247,12 @@
         "homeTeam": {
           "name": "Carolina Hurricanes",
           "abbreviation": "CAR",
-          "record": "22-4-3"
+          "record": "23-4-3"
         },
         "awayTeam": {
           "name": "New York Islanders",
           "abbreviation": "NYI",
-          "record": "14-10-5"
+          "record": "14-11-6"
         },
         "startTime": "2026-12-12T00:00Z",
         "timeET": "7:00 PM ET",
@@ -310,7 +298,7 @@
         "awayTeam": {
           "name": "Westchester Knicks",
           "abbreviation": "WES",
-          "record": "3-7"
+          "record": "4-7"
         },
         "startTime": "2026-12-12T00:00Z",
         "timeET": "7:00 PM ET",
@@ -352,12 +340,12 @@
         "homeTeam": {
           "name": "Capital City Go-Go",
           "abbreviation": "CAP",
-          "record": "2-9"
+          "record": "2-10"
         },
         "awayTeam": {
           "name": "College Park Skyhawks",
           "abbreviation": "CPS",
-          "record": "4-8"
+          "record": "5-8"
         },
         "startTime": "2026-12-12T00:00Z",
         "timeET": "7:00 PM ET",
@@ -379,7 +367,7 @@
         "awayTeam": {
           "name": "Long Island Nets",
           "abbreviation": "LIN",
-          "record": "6-4"
+          "record": "6-5"
         },
         "startTime": "2026-12-12T00:30Z",
         "timeET": "7:30 PM ET",
@@ -393,17 +381,18 @@
         "id": "nba-401909456",
         "sport": "NBA",
         "homeTeam": {
-          "name": "TBD",
-          "abbreviation": "TBD"
+          "name": "Boston Celtics",
+          "abbreviation": "BOS"
         },
         "awayTeam": {
-          "name": "TBD",
-          "abbreviation": "TBD"
+          "name": "San Antonio Spurs",
+          "abbreviation": "SA"
         },
         "startTime": "2026-12-12T01:00Z",
         "timeET": "8:00 PM ET",
         "channels": [
-          "Amazon Prime"
+          "Amazon Prime",
+          "ERADM"
         ],
         "status": "upcoming",
         "venue": "Hinkle Fieldhouse, Indianapolis, IN",
@@ -415,7 +404,7 @@
         "homeTeam": {
           "name": "Purdue Boilermakers",
           "abbreviation": "PUR",
-          "record": "4-6"
+          "record": "5-6"
         },
         "awayTeam": {
           "name": "Tennessee Volunteers",
@@ -437,7 +426,7 @@
         "homeTeam": {
           "name": "Texas Legends",
           "abbreviation": "TEX",
-          "record": "4-5"
+          "record": "4-6"
         },
         "awayTeam": {
           "name": "Laketown Squadron",
@@ -458,7 +447,7 @@
         "homeTeam": {
           "name": "Memphis Hustle",
           "abbreviation": "MHU",
-          "record": "4-6"
+          "record": "4-7"
         },
         "awayTeam": {
           "name": "Osceola Magic",
@@ -484,7 +473,7 @@
         "awayTeam": {
           "name": "Cal State Bakersfield Roadrunners",
           "abbreviation": "CSUB",
-          "record": "2-6"
+          "record": "2-7"
         },
         "startTime": "2026-12-12T03:00Z",
         "timeET": "10:00 PM ET",
@@ -501,12 +490,12 @@
         "homeTeam": {
           "name": "San Jose Sharks",
           "abbreviation": "SJ",
-          "record": "13-17-3"
+          "record": "14-18-3"
         },
         "awayTeam": {
           "name": "Los Angeles Kings",
           "abbreviation": "LA",
-          "record": "12-13-2"
+          "record": "13-13-2"
         },
         "startTime": "2026-12-12T03:00Z",
         "timeET": "10:00 PM ET",
@@ -525,12 +514,12 @@
         "homeTeam": {
           "name": "Santa Cruz Warriors",
           "abbreviation": "SCW",
-          "record": "4-5"
+          "record": "4-7"
         },
         "awayTeam": {
           "name": "Coachella Valley Lakers",
           "abbreviation": "CVL",
-          "record": "7-4"
+          "record": "7-5"
         },
         "startTime": "2026-12-12T03:00Z",
         "timeET": "10:00 PM ET",
@@ -555,7 +544,7 @@
         "awayTeam": {
           "name": "Rip City Remix",
           "abbreviation": "RCITY",
-          "record": "5-5"
+          "record": "6-5"
         },
         "startTime": "2026-12-12T03:00Z",
         "timeET": "10:00 PM ET",
@@ -566,60 +555,44 @@
         "venue": "Frontwave Arena, Oceanside, CA"
       }
     ],
-    "lastUpdated": "2026-12-07T04:30:04.216Z"
+    "lastUpdated": "2026-12-11T11:00:02.974Z"
   },
   "social": {
-    "caption": "🏟️ What's On Tonight — Friday, December 11, 2026\n\n⛳ Golf  ·  🏀 International Basketball  ·  ⚽ Soccer  ·  🏀 College Basketball  ·  🏒 NHL  ·  🏀 NBA\n\n26 games on tonight — swipe to see the full schedule with channel info!\n\nKnow where to watch. Every game. Every channel.\n📲 Follow @any_and_all_sports for daily schedules!\n\n— — — — — — — — — —\n\n#AnyAndAllSports #WhatsOnTonight #SportsTonight\n#SportsSchedule #SportsTV #SportsTVSchedule #WatchSports\n#WhereToWatch #GameTonight #SportsOnTV #LiveSports\n\n#Golf #PGA #PGATour #LPGA #LIVGolf #ChampionsTour #DPWorldTour\n#FIBA #EuroLeague #InternationalBasketball #BasketballWorldCup\n#Soccer #Football #PremierLeague #LaLiga #SerieA #Bundesliga #MLS #UCL #ChampionsLeague\n#MarchMadness #CollegeBasketball #NCAAB #NCAABasketball #CollegeHoops #FinalFour\n#NHL #NHLTonight #Hockey #StanleyCup #NHLonTNT #NHLonESPN\n#NBA #NBATonight #NBABasketball #NBAonESPN #NBAonTNT\n\n#NBA #NFL #MLB #NHL #Soccer #Golf #UFC #Tennis #F1\n#CollegeBasketball #MarchMadness #WNBA #NASCAR\n#ESPN #FOXSports #TNT #NBC #Peacock #AppleTV #Netflix\n#SportsContent #SportsMedia #SportsNews #DailySports",
+    "caption": "Friday’s slate: golf all day, soccer across Europe, NHL at 7 ET, and Spurs-Celtics at 8 ET. Watch on Golf Channel, USA, Paramount+, ESPN+, NHL Network, NBC Sports, and Amazon Prime. Follow @any_and_all_sports for daily schedules.",
     "hashtags": [
-      "#AnyAndAllSports",
-      "#WhatsOnTonight",
-      "#SportsTonight",
-      "#SportsSchedule",
-      "#SportsTV",
-      "#SportsTVSchedule",
-      "#WatchSports",
-      "#WhereToWatch",
-      "#GameTonight",
-      "#SportsOnTV",
-      "#LiveSports",
-      "#Golf",
-      "#PGA",
-      "#PGATour",
-      "#LPGA",
-      "#LIVGolf",
-      "#ChampionsTour",
-      "#DPWorldTour",
-      "#FIBA",
-      "#EuroLeague",
-      "#InternationalBasketball",
-      "#BasketballWorldCup",
+      "#NBA",
+      "#NHL",
       "#Soccer",
-      "#Football"
+      "#LaLiga",
+      "#Golf",
+      "#CollegeBasketball",
+      "#WNBA",
+      "#MLS",
+      "#EPL",
+      "#SportsSchedule",
+      "#WatchLive",
+      "#AnyAndAllSports"
     ],
     "slides": [
       {
-        "title": "What's On Tonight",
-        "body": "26 events across Golf, International Basketball, Soccer, College Basketball, NHL, NBA."
+        "title": "All-day golf",
+        "body": "PGA Tour Q-School and the Mauritius Open start at 12:00 AM ET on Golf Channel."
       },
       {
-        "title": "Game 1",
-        "body": "PGA Tour at PGA Tour Q-School presented by Korn Ferry 12:00 AM ET on Golf Chnl"
+        "title": "Soccer in the afternoon",
+        "body": "Sevilla at Elche leads the slate at 3:00 PM ET on ESPN Deportes and ESPN+."
       },
       {
-        "title": "Game 2",
-        "body": "DP World Tour at AfrAsia Bank Mauritius Open 12:00 AM ET on Check listings"
+        "title": "NHL at 7 ET",
+        "body": "Rangers-Red Wings, Flames-Flyers, and Islanders-Hurricanes all drop at 7:00 PM ET."
       },
       {
-        "title": "Game 3",
-        "body": "Sydney Kings at New Zealand Breakers 1:30 AM ET on Check listings"
+        "title": "NBA prime time",
+        "body": "Spurs at Celtics tips at 8:00 PM ET on Amazon Prime and ERADM."
       },
       {
-        "title": "Game 4",
-        "body": "Schalke 04 at Hamburg SV 2:30 PM ET on Check listings"
-      },
-      {
-        "title": "Game 5",
-        "body": "Frosinone at Udinese 2:45 PM ET on Paramount+"
+        "title": "Follow the schedule",
+        "body": "Stay on top of every daily slate with @any_and_all_sports."
       }
     ],
     "pngFiles": [
@@ -630,5 +603,5 @@
       "slide-5.png"
     ]
   },
-  "lastUpdated": "2026-12-07T04:45:19.199Z"
+  "lastUpdated": "2026-12-11T11:00:10.739Z"
 }
