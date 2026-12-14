@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-06",
-  "scheduleHash": "2af1323bbf971f430f6a64026e9df093d331500ebcc29044c6d1ec9bf5a58e14",
+  "date": "2026-12-14",
+  "scheduleHash": "0d3d72cf8e83bc80c440db73e76b76b148e2adcaa654e2988330221da6efe33a",
   "reason": "verification",
   "source": "openai",
-  "generatedAt": "2026-12-06T11:03:10.456Z",
+  "generatedAt": "2026-12-14T11:00:14.459Z",
   "model": "gpt-5.4-mini",
   "maxOutputTokens": 1200,
   "openAiUsage": {
-    "input_tokens": 882,
+    "input_tokens": 816,
     "input_tokens_details": {
       "cache_write_tokens": 0,
       "cache_write_tokens_details": {
@@ -16,10 +16,10 @@
       },
       "cached_tokens": 0
     },
-    "output_tokens": 385,
+    "output_tokens": 357,
     "output_tokens_details": {
       "reasoning_tokens": 0
     },
-    "total_tokens": 1267
+    "total_tokens": 1173
   }
 }
