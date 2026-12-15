@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "scheduleHash": "ab0988e4c4f38b39e1f55203baf7f0a251dcb859d5a5deb86fc78281c996fe1b",
+  "reason": "verification",
+  "source": "openai",
+  "generatedAt": "2026-12-15T11:00:13.055Z",
+  "model": "gpt-5.4-mini",
+  "maxOutputTokens": 1200,
+  "openAiUsage": {
+    "input_tokens": 808,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 345,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1153
+  }
+}

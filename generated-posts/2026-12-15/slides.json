@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-15",
+  "slides": [
+    {
+      "title": "Tuesday Sports Slate",
+      "body": "34 games across NBA, NHL, college hoops, and college football."
+    },
+    {
+      "title": "Top TV Games",
+      "body": "Watch Florida-Boston on TNT, Kennesaw State-Tulsa on ESPN, and Duke on ACC Network."
+    },
+    {
+      "title": "NHL Heads",
+      "body": "Rangers-Devils, Lightning-Penguins, and Hurricanes-Blue Jackets all start at 7 ET."
+    },
+    {
+      "title": "Hoops All Night",
+      "body": "UConn, Ole Miss, West Virginia, and Texas Tech headline the college basketball board."
+    },
+    {
+      "title": "Where to Watch",
+      "body": "Use ESPN+, SECN+, truTV, MSG, and other local nets for the full slate."
+    }
+  ],
+  "pngFiles": [
+    "slide-1.png",
+    "slide-2.png",
+    "slide-3.png",
+    "slide-4.png",
+    "slide-5.png",
+    "slide-6.png",
+    "slide-7.png"
+  ],
+  "generatedAt": "2026-12-15T11:00:13.055Z"
+}
