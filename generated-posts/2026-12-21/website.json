@@ -1,0 +1,1116 @@
+{
+  "date": "2026-12-21",
+  "schedule": {
+    "date": "2026-12-21",
+    "games": [
+      {
+        "id": "cfb-401874407",
+        "sport": "College Football",
+        "homeTeam": {
+          "name": "Middle Tennessee Blue Raiders",
+          "abbreviation": "MTSU",
+          "record": "7-5"
+        },
+        "awayTeam": {
+          "name": "App State Mountaineers",
+          "abbreviation": "APP",
+          "record": "7-5"
+        },
+        "startTime": "2026-12-21T16:00Z",
+        "timeET": "11:00 AM ET",
+        "channels": [
+          "ESPN"
+        ],
+        "status": "upcoming",
+        "venue": "Brooks Stadium (SC), Conway, SC",
+        "isNational": true
+      },
+      {
+        "id": "gleague-401932993",
+        "sport": "International Basketball",
+        "homeTeam": {
+          "name": "Valley Suns",
+          "abbreviation": "VALLEY",
+          "record": "1-0"
+        },
+        "awayTeam": {
+          "name": "Grand Rapids Gold",
+          "abbreviation": "GRD",
+          "record": "0-0"
+        },
+        "startTime": "2026-12-21T16:30Z",
+        "timeET": "11:30 AM ET",
+        "channels": [
+          "Roku",
+          "NBA App"
+        ],
+        "status": "upcoming",
+        "venue": "Orange County Convention Center, Orlando, FL",
+        "isNational": true
+      },
+      {
+        "id": "ncaaw-401927074",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Michigan Wolverines",
+          "abbreviation": "MICH",
+          "record": "11-0"
+        },
+        "awayTeam": {
+          "name": "Detroit Mercy Titans",
+          "abbreviation": "DETM",
+          "record": "7-6"
+        },
+        "startTime": "2026-12-21T17:00Z",
+        "timeET": "12:00 PM ET",
+        "channels": [
+          "B1G+"
+        ],
+        "status": "upcoming",
+        "venue": "Crisler Center, Ann Arbor, MI",
+        "isNational": true
+      },
+      {
+        "id": "ncaaw-401911516",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Virginia Tech Hokies",
+          "abbreviation": "VT",
+          "record": "13-0"
+        },
+        "awayTeam": {
+          "name": "Radford Highlanders",
+          "abbreviation": "RAD",
+          "record": "8-5"
+        },
+        "startTime": "2026-12-21T17:00Z",
+        "timeET": "12:00 PM ET",
+        "channels": [
+          "ACCNX"
+        ],
+        "status": "upcoming",
+        "venue": "Cassell Coliseum, Blacksburg, VA",
+        "isNational": true
+      },
+      {
+        "id": "gleague-401932994",
+        "sport": "International Basketball",
+        "homeTeam": {
+          "name": "Maine Celtics",
+          "abbreviation": "MNE",
+          "record": "1-0"
+        },
+        "awayTeam": {
+          "name": "Coachella Valley Lakers",
+          "abbreviation": "CVL",
+          "record": "1-0"
+        },
+        "startTime": "2026-12-21T17:00Z",
+        "timeET": "12:00 PM ET",
+        "channels": [
+          "ESPNU"
+        ],
+        "status": "upcoming",
+        "venue": "Orange County Convention Center, Orlando, FL",
+        "isNational": true
+      },
+      {
+        "id": "ncaam-401921726",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Miami Hurricanes",
+          "abbreviation": "MIA",
+          "record": "10-3"
+        },
+        "awayTeam": {
+          "name": "South Carolina Upstate Spartans",
+          "abbreviation": "UPST",
+          "record": "5-9"
+        },
+        "startTime": "2026-12-21T18:00Z",
+        "timeET": "1:00 PM ET",
+        "channels": [
+          "ACCNX"
+        ],
+        "status": "upcoming",
+        "venue": "Watsco Center, Coral Gables, FL",
+        "isNational": true
+      },
+      {
+        "id": "ncaaw-401918838",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Vanderbilt Commodores",
+          "abbreviation": "VAN",
+          "record": "11-2"
+        },
+        "awayTeam": {
+          "name": "Tennessee State Lady Tigers",
+          "abbreviation": "TNST",
+          "record": "5-8"
+        },
+        "startTime": "2026-12-21T18:00Z",
+        "timeET": "1:00 PM ET",
+        "channels": [
+          "SECN+"
+        ],
+        "status": "upcoming",
+        "venue": "Memorial Gymnasium (TN), Nashville, TN",
+        "isNational": true
+      },
+      {
+        "id": "ncaaw-401929335",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "South Dakota State Jackrabbits",
+          "abbreviation": "SDST",
+          "record": "8-5"
+        },
+        "awayTeam": {
+          "name": "Ole Miss Rebels",
+          "abbreviation": "MISS",
+          "record": "11-1"
+        },
+        "startTime": "2026-12-21T18:15Z",
+        "timeET": "1:15 PM ET",
+        "channels": [
+          "BallerTV"
+        ],
+        "status": "upcoming",
+        "venue": "Rubin Arena, Palm Beach, FL"
+      },
+      {
+        "id": "primeiraliga-401885360",
+        "sport": "Soccer",
+        "homeTeam": {
+          "name": "Rio Ave",
+          "abbreviation": "RAFC",
+          "record": "3-3-8"
+        },
+        "awayTeam": {
+          "name": "Benfica",
+          "abbreviation": "SLB",
+          "record": "12-1-1"
+        },
+        "startTime": "2026-12-21T18:45Z",
+        "timeET": "1:45 PM ET",
+        "channels": [],
+        "status": "upcoming",
+        "venue": "Estádio do Rio Ave, Vila do Conde",
+        "tournament": "Primeira Liga"
+      },
+      {
+        "id": "ncaam-401920814",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Texas A&M Aggies",
+          "abbreviation": "TA&M",
+          "record": "11-1"
+        },
+        "awayTeam": {
+          "name": "North Florida Ospreys",
+          "abbreviation": "UNF",
+          "record": "9-5"
+        },
+        "startTime": "2026-12-21T19:00Z",
+        "timeET": "2:00 PM ET",
+        "channels": [
+          "SECN+"
+        ],
+        "status": "upcoming",
+        "venue": "Reed Arena, College Station, TX",
+        "isNational": true
+      },
+      {
+        "id": "ncaaw-401918653",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Oklahoma Sooners",
+          "abbreviation": "OU",
+          "record": "11-2"
+        },
+        "awayTeam": {
+          "name": "UL Monroe Warhawks",
+          "abbreviation": "ULM",
+          "record": "4-9"
+        },
+        "startTime": "2026-12-21T19:00Z",
+        "timeET": "2:00 PM ET",
+        "channels": [
+          "SECN+"
+        ],
+        "status": "upcoming",
+        "venue": "Lloyd Noble Center, Norman, OK",
+        "isNational": true
+      },
+      {
+        "id": "nhl-401892978",
+        "sport": "NHL",
+        "homeTeam": {
+          "name": "Toronto Maple Leafs",
+          "abbreviation": "TOR",
+          "record": "12-19-6"
+        },
+        "awayTeam": {
+          "name": "Washington Capitals",
+          "abbreviation": "WSH",
+          "record": "18-15-0"
+        },
+        "startTime": "2026-12-21T19:00Z",
+        "timeET": "2:00 PM ET",
+        "channels": [
+          "ESPN+",
+          "NHL Net",
+          "MNMT"
+        ],
+        "status": "upcoming",
+        "venue": "Scotiabank Arena, Toronto, ON",
+        "isNational": true
+      },
+      {
+        "id": "gleague-401932995",
+        "sport": "International Basketball",
+        "homeTeam": {
+          "name": "San Diego Clippers",
+          "abbreviation": "SAN",
+          "record": "0-1"
+        },
+        "awayTeam": {
+          "name": "Windy City Bulls",
+          "abbreviation": "WCB",
+          "record": "0-1"
+        },
+        "startTime": "2026-12-21T19:00Z",
+        "timeET": "2:00 PM ET",
+        "channels": [
+          "NBA TV"
+        ],
+        "status": "upcoming",
+        "venue": "Orange County Convention Center, Orlando, FL",
+        "isNational": true
+      },
+      {
+        "id": "cfb-401874408",
+        "sport": "College Football",
+        "homeTeam": {
+          "name": "Texas State Bobcats",
+          "abbreviation": "TXST",
+          "record": "7-5"
+        },
+        "awayTeam": {
+          "name": "Western Michigan Broncos",
+          "abbreviation": "WMU",
+          "record": "8-4"
+        },
+        "startTime": "2026-12-21T19:30Z",
+        "timeET": "2:30 PM ET",
+        "channels": [
+          "ESPN"
+        ],
+        "status": "upcoming",
+        "venue": "Albertsons Stadium, Boise, ID",
+        "isNational": true
+      },
+      {
+        "id": "gleague-401932996",
+        "sport": "International Basketball",
+        "homeTeam": {
+          "name": "Sioux Falls Skyforce",
+          "abbreviation": "SXF",
+          "record": "1-0"
+        },
+        "awayTeam": {
+          "name": "Greensboro Swarm",
+          "abbreviation": "GBO",
+          "record": "1-0"
+        },
+        "startTime": "2026-12-21T19:30Z",
+        "timeET": "2:30 PM ET",
+        "channels": [
+          "ESPNU"
+        ],
+        "status": "upcoming",
+        "venue": "Orange County Convention Center, Orlando, FL",
+        "isNational": true
+      },
+      {
+        "id": "ncaaw-401922863",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Arizona State Sun Devils",
+          "abbreviation": "ASU",
+          "record": "14-0"
+        },
+        "awayTeam": {
+          "name": "Utah Utes",
+          "abbreviation": "UTAH",
+          "record": "9-3"
+        },
+        "startTime": "2026-12-21T20:00Z",
+        "timeET": "3:00 PM ET",
+        "channels": [
+          "ESPN+"
+        ],
+        "status": "upcoming",
+        "venue": "Desert Financial Arena, Tempe, AZ",
+        "isNational": true
+      },
+      {
+        "id": "epl-401879202",
+        "sport": "Soccer",
+        "homeTeam": {
+          "name": "Chelsea",
+          "abbreviation": "CHE",
+          "record": "7-2-6"
+        },
+        "awayTeam": {
+          "name": "Aston Villa",
+          "abbreviation": "AVL",
+          "record": "5-7-3"
+        },
+        "startTime": "2026-12-21T20:00Z",
+        "timeET": "3:00 PM ET",
+        "channels": [
+          "USA Net",
+          "Universo"
+        ],
+        "status": "upcoming",
+        "venue": "Stamford Bridge, London",
+        "isNational": true,
+        "tournament": "Premier League"
+      },
+      {
+        "id": "laliga-401882765",
+        "sport": "Soccer",
+        "homeTeam": {
+          "name": "Athletic Club",
+          "abbreviation": "ATH",
+          "record": "6-6-4"
+        },
+        "awayTeam": {
+          "name": "Real Betis",
+          "abbreviation": "BET",
+          "record": "9-4-3"
+        },
+        "startTime": "2026-12-21T20:00Z",
+        "timeET": "3:00 PM ET",
+        "channels": [
+          "ESPN+"
+        ],
+        "status": "upcoming",
+        "venue": "San Mamés, Bilbao",
+        "isNational": true,
+        "tournament": "La Liga"
+      },
+      {
+        "id": "primeiraliga-401885362",
+        "sport": "Soccer",
+        "homeTeam": {
+          "name": "FC Famalicao",
+          "abbreviation": "FCF",
+          "record": "4-5-5"
+        },
+        "awayTeam": {
+          "name": "FC Porto",
+          "abbreviation": "FCP",
+          "record": "13-1-0"
+        },
+        "startTime": "2026-12-21T20:45Z",
+        "timeET": "3:45 PM ET",
+        "channels": [],
+        "status": "upcoming",
+        "venue": "Estádio Municipal 22 de Junho, Vila Nova de Famalicão",
+        "tournament": "Primeira Liga"
+      },
+      {
+        "id": "gleague-401932997",
+        "sport": "International Basketball",
+        "homeTeam": {
+          "name": "Austin Spurs",
+          "abbreviation": "AUS",
+          "record": "0-1"
+        },
+        "awayTeam": {
+          "name": "Osceola Magic",
+          "abbreviation": "OSC",
+          "record": "0-1"
+        },
+        "startTime": "2026-12-21T21:30Z",
+        "timeET": "4:30 PM ET",
+        "channels": [
+          "NBA TV"
+        ],
+        "status": "upcoming",
+        "venue": "Orange County Convention Center, Orlando, FL",
+        "isNational": true
+      },
+      {
+        "id": "ncaam-401921829",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Vanderbilt Commodores",
+          "abbreviation": "VAN",
+          "record": "12-0"
+        },
+        "awayTeam": {
+          "name": "Milwaukee Panthers",
+          "abbreviation": "MILW",
+          "record": "2-11"
+        },
+        "startTime": "2026-12-21T22:00Z",
+        "timeET": "5:00 PM ET",
+        "channels": [
+          "SECN+"
+        ],
+        "status": "upcoming",
+        "venue": "Memorial Gymnasium (TN), Nashville, TN",
+        "isNational": true
+      },
+      {
+        "id": "gleague-401932998",
+        "sport": "International Basketball",
+        "homeTeam": {
+          "name": "Rip City Remix",
+          "abbreviation": "RCITY",
+          "record": "0-1"
+        },
+        "awayTeam": {
+          "name": "Long Island Nets",
+          "abbreviation": "LIN",
+          "record": "1-0"
+        },
+        "startTime": "2026-12-21T22:00Z",
+        "timeET": "5:00 PM ET",
+        "channels": [
+          "ESPNU"
+        ],
+        "status": "upcoming",
+        "venue": "Orange County Convention Center, Orlando, FL",
+        "isNational": true
+      },
+      {
+        "id": "ncaam-401911216",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "George Washington Revolutionaries",
+          "abbreviation": "GW",
+          "record": "11-2"
+        },
+        "awayTeam": {
+          "name": "Utah State Aggies",
+          "abbreviation": "USU",
+          "record": "11-1"
+        },
+        "startTime": "2026-12-21T23:30Z",
+        "timeET": "6:30 PM ET",
+        "channels": [
+          "CBSSN"
+        ],
+        "status": "upcoming",
+        "venue": "Fifth Third Arena (TX), Frisco, TX",
+        "isNational": true
+      },
+      {
+        "id": "nba-401910159",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "Charlotte Hornets",
+          "abbreviation": "CHA",
+          "record": "9-18"
+        },
+        "awayTeam": {
+          "name": "Philadelphia 76ers",
+          "abbreviation": "PHI",
+          "record": "19-9"
+        },
+        "startTime": "2026-12-22T00:00Z",
+        "timeET": "7:00 PM ET",
+        "channels": [
+          "NBA League Pass"
+        ],
+        "status": "upcoming",
+        "venue": "Spectrum Center, Charlotte, NC"
+      },
+      {
+        "id": "nba-401910160",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "Cleveland Cavaliers",
+          "abbreviation": "CLE",
+          "record": "12-17"
+        },
+        "awayTeam": {
+          "name": "New York Knicks",
+          "abbreviation": "NY",
+          "record": "15-13"
+        },
+        "startTime": "2026-12-22T00:00Z",
+        "timeET": "7:00 PM ET",
+        "channels": [
+          "NBCSN"
+        ],
+        "status": "upcoming",
+        "venue": "Rocket Arena, Cleveland, OH",
+        "isNational": true
+      },
+      {
+        "id": "nba-401910161",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "Orlando Magic",
+          "abbreviation": "ORL",
+          "record": "14-13"
+        },
+        "awayTeam": {
+          "name": "Sacramento Kings",
+          "abbreviation": "SAC",
+          "record": "4-23"
+        },
+        "startTime": "2026-12-22T00:00Z",
+        "timeET": "7:00 PM ET",
+        "channels": [
+          "NBA League Pass"
+        ],
+        "status": "upcoming",
+        "venue": "Kia Center, Orlando, FL"
+      },
+      {
+        "id": "ncaam-401909692",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Duke Blue Devils",
+          "abbreviation": "DUKE",
+          "record": "10-2"
+        },
+        "awayTeam": {
+          "name": "Texas Tech Red Raiders",
+          "abbreviation": "TTU",
+          "record": "9-2"
+        },
+        "startTime": "2026-12-22T00:00Z",
+        "timeET": "7:00 PM ET",
+        "channels": [
+          "Amazon Prime"
+        ],
+        "status": "upcoming",
+        "venue": "Madison Square Garden, New York, NY",
+        "isNational": true
+      },
+      {
+        "id": "ncaam-401906777",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Florida Gators",
+          "abbreviation": "FLA",
+          "record": "10-2"
+        },
+        "awayTeam": {
+          "name": "Florida A&M Rattlers",
+          "abbreviation": "FAMU",
+          "record": "0-12"
+        },
+        "startTime": "2026-12-22T00:00Z",
+        "timeET": "7:00 PM ET",
+        "channels": [
+          "SEC Network"
+        ],
+        "status": "upcoming",
+        "venue": "Tower Hill Arena, Gainesville, FL",
+        "isNational": true
+      },
+      {
+        "id": "ncaam-401921771",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "West Virginia Mountaineers",
+          "abbreviation": "WVU",
+          "record": "11-2"
+        },
+        "awayTeam": {
+          "name": "South Carolina State Bulldogs",
+          "abbreviation": "SCST",
+          "record": "4-9"
+        },
+        "startTime": "2026-12-22T00:00Z",
+        "timeET": "7:00 PM ET",
+        "channels": [
+          "ESPN+"
+        ],
+        "status": "upcoming",
+        "venue": "Hope Coliseum, Morgantown, WV",
+        "isNational": true
+      },
+      {
+        "id": "nhl-401892979",
+        "sport": "NHL",
+        "homeTeam": {
+          "name": "Florida Panthers",
+          "abbreviation": "FLA",
+          "record": "21-10-5"
+        },
+        "awayTeam": {
+          "name": "St. Louis Blues",
+          "abbreviation": "STL",
+          "record": "19-14-4"
+        },
+        "startTime": "2026-12-22T00:00Z",
+        "timeET": "7:00 PM ET",
+        "channels": [
+          "ESPN+",
+          "Scripps Sports",
+          "Blues App",
+          "BN+"
+        ],
+        "status": "upcoming",
+        "venue": "Amerant Bank Arena, Sunrise, FL",
+        "isNational": true
+      },
+      {
+        "id": "nhl-401892980",
+        "sport": "NHL",
+        "homeTeam": {
+          "name": "Philadelphia Flyers",
+          "abbreviation": "PHI",
+          "record": "15-17-6"
+        },
+        "awayTeam": {
+          "name": "Columbus Blue Jackets",
+          "abbreviation": "CBJ",
+          "record": "16-17-1"
+        },
+        "startTime": "2026-12-22T00:00Z",
+        "timeET": "7:00 PM ET",
+        "channels": [
+          "ESPN+",
+          "NBC Sports",
+          "CBJNHL"
+        ],
+        "status": "upcoming",
+        "venue": "Xfinity Mobile Arena, Philadelphia, PA",
+        "isNational": true
+      },
+      {
+        "id": "gleague-401932999",
+        "sport": "International Basketball",
+        "homeTeam": {
+          "name": "Motor City Cruise",
+          "abbreviation": "MCC",
+          "record": "1-0"
+        },
+        "awayTeam": {
+          "name": "College Park Skyhawks",
+          "abbreviation": "CPS",
+          "record": "0-1"
+        },
+        "startTime": "2026-12-22T00:00Z",
+        "timeET": "7:00 PM ET",
+        "channels": [
+          "NBA TV"
+        ],
+        "status": "upcoming",
+        "venue": "Orange County Convention Center, Orlando, FL",
+        "isNational": true
+      },
+      {
+        "id": "nba-401910162",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "Brooklyn Nets",
+          "abbreviation": "BKN",
+          "record": "10-18"
+        },
+        "awayTeam": {
+          "name": "Portland Trail Blazers",
+          "abbreviation": "POR",
+          "record": "17-11"
+        },
+        "startTime": "2026-12-22T00:30Z",
+        "timeET": "7:30 PM ET",
+        "channels": [
+          "NBA League Pass",
+          "KUNP 16",
+          "BlazerVision",
+          "DAZN (YES)"
+        ],
+        "status": "upcoming",
+        "venue": "Barclays Center, Brooklyn, NY"
+      },
+      {
+        "id": "nba-401910163",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "Miami Heat",
+          "abbreviation": "MIA",
+          "record": "19-9"
+        },
+        "awayTeam": {
+          "name": "Chicago Bulls",
+          "abbreviation": "CHI",
+          "record": "12-16"
+        },
+        "startTime": "2026-12-22T00:30Z",
+        "timeET": "7:30 PM ET",
+        "channels": [
+          "NBA League Pass"
+        ],
+        "status": "upcoming",
+        "venue": "Kaseya Center, Miami, FL"
+      },
+      {
+        "id": "gleague-401933000",
+        "sport": "International Basketball",
+        "homeTeam": {
+          "name": "Memphis Hustle",
+          "abbreviation": "MHU",
+          "record": "0-1"
+        },
+        "awayTeam": {
+          "name": "Capital City Go-Go",
+          "abbreviation": "CAP",
+          "record": "1-0"
+        },
+        "startTime": "2026-12-22T00:30Z",
+        "timeET": "7:30 PM ET",
+        "channels": [
+          "ESPNEWS"
+        ],
+        "status": "upcoming",
+        "venue": "Orange County Convention Center, Orlando, FL",
+        "isNational": true
+      },
+      {
+        "id": "nba-401910164",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "Minnesota Timberwolves",
+          "abbreviation": "MIN",
+          "record": "20-9"
+        },
+        "awayTeam": {
+          "name": "Phoenix Suns",
+          "abbreviation": "PHX",
+          "record": "14-14"
+        },
+        "startTime": "2026-12-22T01:00Z",
+        "timeET": "8:00 PM ET",
+        "channels": [
+          "NBA League Pass",
+          "Suns Live",
+          "Arizona's Family CBS5",
+          "KPHE",
+          "KPHO"
+        ],
+        "status": "upcoming",
+        "venue": "Target Center, Minneapolis, MN"
+      },
+      {
+        "id": "nba-401910165",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "New Orleans Pelicans",
+          "abbreviation": "NO",
+          "record": "8-22"
+        },
+        "awayTeam": {
+          "name": "Memphis Grizzlies",
+          "abbreviation": "MEM",
+          "record": "19-11"
+        },
+        "startTime": "2026-12-22T01:00Z",
+        "timeET": "8:00 PM ET",
+        "channels": [
+          "NBA League Pass",
+          "DAZN MEM",
+          "GCSEN",
+          "Pelicans.com"
+        ],
+        "status": "upcoming",
+        "venue": "Smoothie King Center, New Orleans, LA"
+      },
+      {
+        "id": "nba-401910166",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "San Antonio Spurs",
+          "abbreviation": "SA",
+          "record": "24-6"
+        },
+        "awayTeam": {
+          "name": "Milwaukee Bucks",
+          "abbreviation": "MIL",
+          "record": "5-25"
+        },
+        "startTime": "2026-12-22T01:00Z",
+        "timeET": "8:00 PM ET",
+        "channels": [
+          "NBA League Pass",
+          "MyMi",
+          "Bucks App",
+          "DAZN SAS"
+        ],
+        "status": "upcoming",
+        "venue": "Frost Bank Center, San Antonio, TX"
+      },
+      {
+        "id": "ncaam-401906874",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Texas Longhorns",
+          "abbreviation": "TEX",
+          "record": "12-0"
+        },
+        "awayTeam": {
+          "name": "Prairie View A&M Panthers",
+          "abbreviation": "PV",
+          "record": "4-8"
+        },
+        "startTime": "2026-12-22T01:00Z",
+        "timeET": "8:00 PM ET",
+        "channels": [
+          "SECN+"
+        ],
+        "status": "upcoming",
+        "venue": "Moody Center, Austin, TX",
+        "isNational": true
+      },
+      {
+        "id": "ncaaw-401922862",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Houston Cougars",
+          "abbreviation": "HOU",
+          "record": "9-4"
+        },
+        "awayTeam": {
+          "name": "Baylor Bears",
+          "abbreviation": "BAY",
+          "record": "11-2"
+        },
+        "startTime": "2026-12-22T01:00Z",
+        "timeET": "8:00 PM ET",
+        "channels": [
+          "ESPN+"
+        ],
+        "status": "upcoming",
+        "venue": "Fertitta Center, Houston, TX",
+        "isNational": true
+      },
+      {
+        "id": "wtgl-401944696",
+        "sport": "WTGL",
+        "homeTeam": {
+          "name": "Motor City Golf Club",
+          "abbreviation": "MC",
+          "record": "3-1"
+        },
+        "awayTeam": {
+          "name": "Los Angeles Golf Club",
+          "abbreviation": "LA",
+          "record": "2-2"
+        },
+        "startTime": "2026-12-22T01:00Z",
+        "timeET": "8:00 PM ET",
+        "channels": [
+          "ION"
+        ],
+        "status": "upcoming",
+        "isNational": true,
+        "tournament": "WTGL"
+      },
+      {
+        "id": "nfl-401873139",
+        "sport": "NFL",
+        "homeTeam": {
+          "name": "Kansas City Chiefs",
+          "abbreviation": "KC",
+          "record": "9-4"
+        },
+        "awayTeam": {
+          "name": "New England Patriots",
+          "abbreviation": "NE",
+          "record": "7-6"
+        },
+        "startTime": "2026-12-22T01:15Z",
+        "timeET": "8:15 PM ET",
+        "channels": [
+          "ESPN",
+          "ABC"
+        ],
+        "status": "upcoming",
+        "venue": "Arrowhead Stadium, Kansas City, MO",
+        "isNational": true
+      },
+      {
+        "id": "ncaam-401909748",
+        "sport": "College Basketball",
+        "homeTeam": {
+          "name": "Arizona Wildcats",
+          "abbreviation": "ARIZ",
+          "record": "10-2"
+        },
+        "awayTeam": {
+          "name": "Northern Illinois Huskies",
+          "abbreviation": "NIU",
+          "record": "9-4"
+        },
+        "startTime": "2026-12-22T02:00Z",
+        "timeET": "9:00 PM ET",
+        "channels": [
+          "CBSSN"
+        ],
+        "status": "upcoming",
+        "venue": "McKale Center at ALKEME Arena, Tucson, AZ",
+        "isNational": true
+      },
+      {
+        "id": "nhl-401892981",
+        "sport": "NHL",
+        "homeTeam": {
+          "name": "Vancouver Canucks",
+          "abbreviation": "VAN",
+          "record": "7-29-2"
+        },
+        "awayTeam": {
+          "name": "Utah Mammoth",
+          "abbreviation": "UTA",
+          "record": "20-13-5"
+        },
+        "startTime": "2026-12-22T02:00Z",
+        "timeET": "9:00 PM ET",
+        "channels": [
+          "ESPN+",
+          "Utah 16",
+          "Mammoth+"
+        ],
+        "status": "upcoming",
+        "venue": "Rogers Arena, Vancouver, BC",
+        "isNational": true
+      },
+      {
+        "id": "nba-401910167",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "Los Angeles Lakers",
+          "abbreviation": "LAL",
+          "record": "22-6"
+        },
+        "awayTeam": {
+          "name": "Indiana Pacers",
+          "abbreviation": "IND",
+          "record": "12-16"
+        },
+        "startTime": "2026-12-22T03:00Z",
+        "timeET": "10:00 PM ET",
+        "channels": [
+          "NBA TV",
+          "Spectrum Sports Net",
+          "Spectrum Sports Net +",
+          "DAZN IND"
+        ],
+        "status": "upcoming",
+        "venue": "crypto.com Arena, Los Angeles, CA",
+        "isNational": true
+      },
+      {
+        "id": "nhl-401892982",
+        "sport": "NHL",
+        "homeTeam": {
+          "name": "Vegas Golden Knights",
+          "abbreviation": "VGK",
+          "record": "19-8-9"
+        },
+        "awayTeam": {
+          "name": "Carolina Hurricanes",
+          "abbreviation": "CAR",
+          "record": "27-5-3"
+        },
+        "startTime": "2026-12-22T03:00Z",
+        "timeET": "10:00 PM ET",
+        "channels": [
+          "ESPN+",
+          "CARNHL",
+          "Scripps Sports"
+        ],
+        "status": "upcoming",
+        "venue": "T-Mobile Arena, Las Vegas, NV",
+        "isNational": true
+      },
+      {
+        "id": "nba-401910168",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "LA Clippers",
+          "abbreviation": "LAC",
+          "record": "5-22"
+        },
+        "awayTeam": {
+          "name": "Denver Nuggets",
+          "abbreviation": "DEN",
+          "record": "14-12"
+        },
+        "startTime": "2026-12-22T03:30Z",
+        "timeET": "10:30 PM ET",
+        "channels": [
+          "NBA League Pass",
+          "ClipperVision"
+        ],
+        "status": "upcoming",
+        "venue": "Intuit Dome, Inglewood, CA"
+      }
+    ],
+    "lastUpdated": "2026-12-21T11:00:05.104Z"
+  },
+  "social": {
+    "caption": "Monday’s schedule is packed: NHL, NBA, college hoops, college football, and big soccer from the Premier League and La Liga. Start with Capitals-Maple Leafs, then catch Aston Villa-Chelsea and Real Betis-Athletic Club. Full day on ESPN, ESPN+, NBA TV, NHL Net, USA, and more. Follow @any_and_all_sports for daily watch guides.",
+    "hashtags": [
+      "#SportsSchedule",
+      "#NHL",
+      "#NBA",
+      "#CollegeBasketball",
+      "#CollegeFootball",
+      "#PremierLeague",
+      "#LaLiga",
+      "#Soccer",
+      "#ESPN",
+      "#ESPNPlus",
+      "#NBATV",
+      "#NHLNetwork",
+      "#USANetwork",
+      "#AnyAndAllSports"
+    ],
+    "slides": [
+      {
+        "title": "Top games to watch",
+        "body": "Capitals at Maple Leafs, 2 PM ET on ESPN+, NHL Net, MNMT. Aston Villa at Chelsea, 3 PM ET on USA Net, Universo."
+      },
+      {
+        "title": "Hoops all afternoon",
+        "body": "NBA G League, college hoops, and more: ESPN+, SECN+, ACCNX, B1G+, ESPNU, BallerTV, NBA TV."
+      },
+      {
+        "title": "Soccer spotlight",
+        "body": "Benfica at Rio Ave, 1:45 PM ET. Real Betis at Athletic Club, 3 PM ET on ESPN+."
+      },
+      {
+        "title": "Football on the board",
+        "body": "App State at Middle Tennessee, 11 AM ET on ESPN. Western Michigan at Texas State, 2:30 PM ET on ESPN."
+      },
+      {
+        "title": "Follow the guide",
+        "body": "Track every start time and channel all day with @any_and_all_sports."
+      }
+    ],
+    "pngFiles": [
+      "slide-1.png",
+      "slide-2.png",
+      "slide-3.png",
+      "slide-4.png",
+      "slide-5.png",
+      "slide-6.png",
+      "slide-7.png",
+      "slide-8.png",
+      "slide-9.png"
+    ]
+  },
+  "lastUpdated": "2026-12-21T11:00:13.577Z"
+}
