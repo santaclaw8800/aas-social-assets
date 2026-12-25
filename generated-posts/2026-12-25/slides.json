@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-25",
+  "slides": [
+    {
+      "title": "Christmas Day Schedule",
+      "body": "8 games today: 4 NBA, 4 NFL. Follow @any_and_all_sports for the full slate."
+    },
+    {
+      "title": "Noon Tip",
+      "body": "Spurs at Knicks, 12:00 PM ET on ABC/ESPN/ERADM."
+    },
+    {
+      "title": "Afternoon Action",
+      "body": "Heat at Celtics 2:30 PM ET on ABC/ESPN/ERADM. Bills at Broncos 4:30 PM ET on Netflix."
+    },
+    {
+      "title": "Prime Time",
+      "body": "76ers at Lakers at 5:00 PM ET on ABC/ESPN. Seahawks vs Rams at 8:15 PM ET on Fox."
+    },
+    {
+      "title": "Late Games",
+      "body": "Thunder at Wolves, 8:00 PM ET. Nuggets at Warriors, 10:30 PM ET. Both on ABC/ESPN."
+    }
+  ],
+  "pngFiles": [
+    "slide-1.png",
+    "slide-2.png"
+  ],
+  "generatedAt": "2026-12-25T11:00:10.765Z"
+}

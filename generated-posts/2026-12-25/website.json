@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-25",
+  "schedule": {
+    "date": "2026-12-25",
+    "games": [
+      {
+        "id": "nba-401909097",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "New York Knicks",
+          "abbreviation": "NY",
+          "record": "15-15"
+        },
+        "awayTeam": {
+          "name": "San Antonio Spurs",
+          "abbreviation": "SA",
+          "record": "26-6"
+        },
+        "startTime": "2026-12-25T17:00Z",
+        "timeET": "12:00 PM ET",
+        "channels": [
+          "ABC",
+          "ESPN",
+          "ERADM"
+        ],
+        "status": "upcoming",
+        "venue": "Madison Square Garden, New York, NY",
+        "isNational": true
+      },
+      {
+        "id": "nfl-401873141",
+        "sport": "NFL",
+        "homeTeam": {
+          "name": "Chicago Bears",
+          "abbreviation": "CHI",
+          "record": "11-3"
+        },
+        "awayTeam": {
+          "name": "Green Bay Packers",
+          "abbreviation": "GB",
+          "record": "8-6"
+        },
+        "startTime": "2026-12-25T18:00Z",
+        "timeET": "1:00 PM ET",
+        "channels": [
+          "Netflix"
+        ],
+        "status": "upcoming",
+        "venue": "Soldier Field, Chicago, IL",
+        "isNational": true
+      },
+      {
+        "id": "nba-401909098",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "Boston Celtics",
+          "abbreviation": "BOS",
+          "record": "22-8"
+        },
+        "awayTeam": {
+          "name": "Miami Heat",
+          "abbreviation": "MIA",
+          "record": "20-10"
+        },
+        "startTime": "2026-12-25T19:30Z",
+        "timeET": "2:30 PM ET",
+        "channels": [
+          "ABC",
+          "ESPN",
+          "ERADM"
+        ],
+        "status": "upcoming",
+        "venue": "TD Garden, Boston, MA",
+        "isNational": true
+      },
+      {
+        "id": "nfl-401873142",
+        "sport": "NFL",
+        "homeTeam": {
+          "name": "Denver Broncos",
+          "abbreviation": "DEN",
+          "record": "11-3"
+        },
+        "awayTeam": {
+          "name": "Buffalo Bills",
+          "abbreviation": "BUF",
+          "record": "12-2"
+        },
+        "startTime": "2026-12-25T21:30Z",
+        "timeET": "4:30 PM ET",
+        "channels": [
+          "Netflix"
+        ],
+        "status": "upcoming",
+        "venue": "Empower Field at Mile High, Denver, CO",
+        "isNational": true
+      },
+      {
+        "id": "nba-401909099",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "Los Angeles Lakers",
+          "abbreviation": "LAL",
+          "record": "23-7"
+        },
+        "awayTeam": {
+          "name": "Philadelphia 76ers",
+          "abbreviation": "PHI",
+          "record": "19-11"
+        },
+        "startTime": "2026-12-25T22:00Z",
+        "timeET": "5:00 PM ET",
+        "channels": [
+          "ABC",
+          "ESPN"
+        ],
+        "status": "upcoming",
+        "venue": "crypto.com Arena, Los Angeles, CA",
+        "isNational": true
+      },
+      {
+        "id": "nba-401909100",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "Minnesota Timberwolves",
+          "abbreviation": "MIN",
+          "record": "21-10"
+        },
+        "awayTeam": {
+          "name": "Oklahoma City Thunder",
+          "abbreviation": "OKC",
+          "record": "16-14"
+        },
+        "startTime": "2026-12-26T01:00Z",
+        "timeET": "8:00 PM ET",
+        "channels": [
+          "ABC",
+          "ESPN"
+        ],
+        "status": "upcoming",
+        "venue": "Target Center, Minneapolis, MN",
+        "isNational": true
+      },
+      {
+        "id": "nfl-401873143",
+        "sport": "NFL",
+        "homeTeam": {
+          "name": "Seattle Seahawks",
+          "abbreviation": "SEA",
+          "record": "9-5"
+        },
+        "awayTeam": {
+          "name": "Los Angeles Rams",
+          "abbreviation": "LAR",
+          "record": "8-6"
+        },
+        "startTime": "2026-12-26T01:15Z",
+        "timeET": "8:15 PM ET",
+        "channels": [
+          "Fox"
+        ],
+        "status": "upcoming",
+        "venue": "Lumen Field, Seattle, WA",
+        "isNational": true
+      },
+      {
+        "id": "nba-401909101",
+        "sport": "NBA",
+        "homeTeam": {
+          "name": "Golden State Warriors",
+          "abbreviation": "GS",
+          "record": "15-15"
+        },
+        "awayTeam": {
+          "name": "Denver Nuggets",
+          "abbreviation": "DEN",
+          "record": "16-12"
+        },
+        "startTime": "2026-12-26T03:30Z",
+        "timeET": "10:30 PM ET",
+        "channels": [
+          "ABC",
+          "ESPN"
+        ],
+        "status": "upcoming",
+        "venue": "Chase Center, San Francisco, CA",
+        "isNational": true
+      }
+    ],
+    "lastUpdated": "2026-12-25T11:00:02.658Z"
+  },
+  "social": {
+    "caption": "Christmas Day hoops leads the slate: 4 NBA games on ABC/ESPN, plus 3 NFL matchups and Rams-Seahawks on Fox. Start with Spurs-Knicks at noon ET, then Celtics-Heat, Sixers-Lakers, Thunder-Wolves, and Nuggets-Warriors late. Follow @any_and_all_sports for daily schedules.",
+    "hashtags": [
+      "#NBA",
+      "#NFL",
+      "#ChristmasDay",
+      "#Schedule",
+      "#GameDay",
+      "#SportsSchedule",
+      "#ABC",
+      "#ESPN",
+      "#FoxSports",
+      "#Netflix",
+      "#Knicks",
+      "#Lakers",
+      "#Warriors",
+      "#Celtics",
+      "#FollowUs"
+    ],
+    "slides": [
+      {
+        "title": "Christmas Day Schedule",
+        "body": "8 games today: 4 NBA, 4 NFL. Follow @any_and_all_sports for the full slate."
+      },
+      {
+        "title": "Noon Tip",
+        "body": "Spurs at Knicks, 12:00 PM ET on ABC/ESPN/ERADM."
+      },
+      {
+        "title": "Afternoon Action",
+        "body": "Heat at Celtics 2:30 PM ET on ABC/ESPN/ERADM. Bills at Broncos 4:30 PM ET on Netflix."
+      },
+      {
+        "title": "Prime Time",
+        "body": "76ers at Lakers at 5:00 PM ET on ABC/ESPN. Seahawks vs Rams at 8:15 PM ET on Fox."
+      },
+      {
+        "title": "Late Games",
+        "body": "Thunder at Wolves, 8:00 PM ET. Nuggets at Warriors, 10:30 PM ET. Both on ABC/ESPN."
+      }
+    ],
+    "pngFiles": [
+      "slide-1.png",
+      "slide-2.png"
+    ]
+  },
+  "lastUpdated": "2026-12-25T11:00:10.765Z"
+}
